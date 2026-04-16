@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Acme Corp",
+    "api_key": "your-knowbe4-api-key-here",
+    "region": "us"
+  },
+  {
+    "name": "Example LLC",
+    "api_key": "your-knowbe4-api-key-here",
+    "region": "us"
+  },
+  {
+    "name": "Demo Industries",
+    "api_key": "your-knowbe4-api-key-here",
+    "region": "eu"
+  }
+]
