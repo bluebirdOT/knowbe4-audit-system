@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m py_compile \"c:\\\\Users\\\\WilliamTorres\\\\OneDrive - JBIT Solutions, LLC\\\\Desktop\\\\KnowBe4-Audit\\\\Audit.py\")",
+      "Bash(gh pr:*)",
+      "Bash(python -m py_compile audit.py)",
+      "Bash(pip list:*)",
+      "Read(//c/Users/WilliamTorres/OneDrive - JBIT Solutions, LLC/Desktop/**)",
+      "Bash(grep -n \"\\\\\\\\\\\\\\\\phishing\\\\\\\\|\\\\\\\\\\\\\\\\training\" \"c:/Users/WilliamTorres/OneDrive - JBIT Solutions, LLC/Desktop/KnowBe4-Audit/audit.py\")",
+      "Bash(python -c \"import py_compile; py_compile.compile\\('audit.py', doraise=True\\); print\\('audit.py: OK'\\)\")",
+      "Bash(python -c \"import py_compile; py_compile.compile\\('knowbe4_server.py', doraise=True\\); print\\('knowbe4_server.py: OK'\\)\")",
+      "Bash(python -c \"from audit import audit_single_client, audit_all_clients_batch, load_clients, load_latest_snapshot; print\\('All 4 imports OK'\\); print\\(f'audit_single_client: {type\\(audit_single_client\\).__name__}'\\); print\\(f'audit_all_clients_batch: {type\\(audit_all_clients_batch\\).__name__}'\\); print\\(f'load_clients: {type\\(load_clients\\).__name__}'\\); print\\(f'load_latest_snapshot: {type\\(load_latest_snapshot\\).__name__}'\\)\")",
+      "Bash(pip show:*)",
+      "Bash(python -m pip show mcp fastmcp httpx)",
+      "Bash(grep -n \"\\\\\\\\\\\\\\\\\\\\\\\\|Windows\\\\|win32\\\\|sys.platform\\\\|os.name\" audit.py)",
+      "Bash(python -m pip show mcp --verbose)",
+      "Bash(python -c \"from mcp.server import Server; import inspect; s = Server\\('test'\\); print\\([m for m in dir\\(s\\) if not m.startswith\\('_'\\)]\\)\")",
+      "Bash(python -c \"from mcp.server.sse import SseServerTransport; print\\('SSE transport available'\\); from starlette.applications import Starlette; print\\('Starlette available'\\); import uvicorn; print\\('uvicorn available'\\)\")",
+      "Bash(python -c \"from mcp import types; print\\(dir\\(types\\)\\)\")",
+      "Bash(python -c \"import py_compile; py_compile.compile\\('knowbe4_server.py', doraise=True\\); print\\('OK'\\)\")",
+      "Bash(python -c \"import py_compile; py_compile.compile\\('encrypt_clients.py', doraise=True\\); print\\('encrypt_clients.py: OK'\\)\")",
+      "Bash(pip install:*)",
+      "Bash(python -c \"import py_compile; py_compile.compile\\('audit.py', doraise=True\\)\")",
+      "Bash(python -c \"import py_compile; py_compile.compile\\('audit.py', doraise=True\\); print\\('audit.py OK'\\)\")",
+      "Bash(python -c \"import py_compile; py_compile.compile\\('knowbe4_server.py', doraise=True\\); print\\('knowbe4_server.py OK'\\)\")",
+      "Bash(python -c \"import py_compile; py_compile.compile\\('encrypt_clients.py', doraise=True\\); print\\('encrypt_clients.py OK'\\)\")",
+      "Bash(python -c \"import sys; sys.path.insert\\(0, '.'\\); from audit import audit_single_client, audit_all_clients_batch, load_clients, load_latest_snapshot; print\\('imports OK'\\)\")",
+      "Bash(python -c ':*)",
+      "Bash(python -c \"import mcp; print\\('mcp:', mcp.__version__\\)\")",
+      "Bash(python -c \"import httpx; print\\('httpx:', httpx.__version__\\)\")",
+      "Bash(python -c \"import mcp; print\\('mcp imported OK'\\)\")",
+      "Bash(python -c \"from mcp.server.fastmcp import FastMCP; print\\('FastMCP import OK'\\)\")"
+    ]
+  }
+}

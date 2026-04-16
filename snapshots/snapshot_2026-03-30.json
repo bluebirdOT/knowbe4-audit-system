@@ -1,0 +1,3982 @@
+{
+  "run_timestamp": "2026-03-30 19:41 UTC",
+  "clients": [
+    {
+      "name": "Contractors Home Appliances",
+      "score": 38,
+      "status": "red",
+      "score_breakdown": {
+        "all_group_types_present": {
+          "score": 13,
+          "max": 40,
+          "status": "warn",
+          "detail": "Missing: Phishing, Training"
+        },
+        "no_empty_groups": {
+          "score": 25,
+          "max": 25,
+          "status": "pass",
+          "detail": "No empty groups, manager count OK"
+        },
+        "unauthorized_groups": {
+          "score": -20,
+          "max": 0,
+          "status": "fail",
+          "detail": "Remove: PHISHING, Training",
+          "rogue_names": [
+            "PHISHING",
+            "Training"
+          ]
+        },
+        "active_phishing_campaign": {
+          "score": 20,
+          "max": 20,
+          "status": "pass",
+          "detail": "2 active phishing campaign(s)"
+        },
+        "active_training_campaign": {
+          "score": 0,
+          "max": 15,
+          "status": "fail",
+          "detail": "No active training campaigns"
+        }
+      },
+      "classified_groups": {
+        "Manager": [
+          {
+            "id": 6624999,
+            "name": "KnowBe4 - Manager",
+            "member_count": 1
+          }
+        ],
+        "Phishing": [],
+        "Training": [],
+        "Unclassified": [
+          {
+            "id": 6433812,
+            "name": "PHISHING",
+            "member_count": 9
+          },
+          {
+            "id": 6433814,
+            "name": "Training",
+            "member_count": 9
+          }
+        ]
+      },
+      "raw_groups": [
+        {
+          "id": 6433812,
+          "name": "PHISHING",
+          "member_count": 9
+        },
+        {
+          "id": 6433814,
+          "name": "Training",
+          "member_count": 9
+        },
+        {
+          "id": 6624999,
+          "name": "KnowBe4 - Manager",
+          "member_count": 1
+        }
+      ],
+      "phishing_campaigns_count": 2,
+      "training_campaigns_count": 4,
+      "drift": {
+        "new_groups": [],
+        "deleted_groups": [],
+        "member_changes": [],
+        "new_client": false
+      },
+      "audited_at": "2026-03-30T19:41:32.437424"
+    },
+    {
+      "name": "Manufacturing Technology Group",
+      "score": 25,
+      "status": "red",
+      "score_breakdown": {
+        "all_group_types_present": {
+          "score": 0,
+          "max": 40,
+          "status": "warn",
+          "detail": "Missing: Manager, Phishing, Training"
+        },
+        "no_empty_groups": {
+          "score": 25,
+          "max": 25,
+          "status": "pass",
+          "detail": "No empty groups, manager count OK"
+        },
+        "unauthorized_groups": {
+          "score": 0,
+          "max": 0,
+          "status": "pass",
+          "detail": "No unauthorized groups",
+          "rogue_names": []
+        },
+        "active_phishing_campaign": {
+          "score": 0,
+          "max": 20,
+          "status": "fail",
+          "detail": "No active phishing campaigns"
+        },
+        "active_training_campaign": {
+          "score": 0,
+          "max": 15,
+          "status": "fail",
+          "detail": "No active training campaigns"
+        }
+      },
+      "classified_groups": {
+        "Manager": [],
+        "Phishing": [],
+        "Training": [],
+        "Unclassified": []
+      },
+      "raw_groups": [],
+      "phishing_campaigns_count": 0,
+      "training_campaigns_count": 0,
+      "drift": {
+        "new_groups": [],
+        "deleted_groups": [],
+        "member_changes": [],
+        "new_client": false
+      },
+      "audited_at": "2026-03-30T19:42:18.671031"
+    },
+    {
+      "name": "October Company",
+      "score": 30,
+      "status": "red",
+      "score_breakdown": {
+        "all_group_types_present": {
+          "score": 40,
+          "max": 40,
+          "status": "pass",
+          "detail": "All 3 group types found"
+        },
+        "no_empty_groups": {
+          "score": 0,
+          "max": 25,
+          "status": "fail",
+          "detail": "Manager group 'KnowBe4 - Manager' has 2 members (expected 1)"
+        },
+        "unauthorized_groups": {
+          "score": -30,
+          "max": 0,
+          "status": "fail",
+          "detail": "Remove: PHISHING, Training, Reports",
+          "rogue_names": [
+            "PHISHING",
+            "Training",
+            "Reports"
+          ]
+        },
+        "active_phishing_campaign": {
+          "score": 20,
+          "max": 20,
+          "status": "pass",
+          "detail": "2 active phishing campaign(s)"
+        },
+        "active_training_campaign": {
+          "score": 0,
+          "max": 15,
+          "status": "fail",
+          "detail": "No active training campaigns"
+        }
+      },
+      "classified_groups": {
+        "Manager": [
+          {
+            "id": 6598726,
+            "name": "KnowBe4 - Manager",
+            "member_count": 2
+          }
+        ],
+        "Phishing": [
+          {
+            "id": 6598728,
+            "name": "KnowBe4 - Phishing",
+            "member_count": 56
+          }
+        ],
+        "Training": [
+          {
+            "id": 6598727,
+            "name": "KnowBe4 - Training",
+            "member_count": 56
+          }
+        ],
+        "Unclassified": [
+          {
+            "id": 6434527,
+            "name": "PHISHING",
+            "member_count": 54
+          },
+          {
+            "id": 6434529,
+            "name": "Training",
+            "member_count": 54
+          },
+          {
+            "id": 6434552,
+            "name": "Reports",
+            "member_count": 2
+          }
+        ]
+      },
+      "raw_groups": [
+        {
+          "id": 6434527,
+          "name": "PHISHING",
+          "member_count": 54
+        },
+        {
+          "id": 6434529,
+          "name": "Training",
+          "member_count": 54
+        },
+        {
+          "id": 6434552,
+          "name": "Reports",
+          "member_count": 2
+        },
+        {
+          "id": 6598726,
+          "name": "KnowBe4 - Manager",
+          "member_count": 2
+        },
+        {
+          "id": 6598727,
+          "name": "KnowBe4 - Training",
+          "member_count": 56
+        },
+        {
+          "id": 6598728,
+          "name": "KnowBe4 - Phishing",
+          "member_count": 56
+        }
+      ],
+      "phishing_campaigns_count": 2,
+      "training_campaigns_count": 5,
+      "drift": {
+        "new_groups": [],
+        "deleted_groups": [],
+        "member_changes": [],
+        "new_client": false
+      },
+      "audited_at": "2026-03-30T19:42:26.589417"
+    },
+    {
+      "name": "Camfour",
+      "score": 55,
+      "status": "yellow",
+      "score_breakdown": {
+        "all_group_types_present": {
+          "score": 40,
+          "max": 40,
+          "status": "pass",
+          "detail": "All 3 group types found"
+        },
+        "no_empty_groups": {
+          "score": 25,
+          "max": 25,
+          "status": "pass",
+          "detail": "No empty groups, manager count OK"
+        },
+        "unauthorized_groups": {
+          "score": -30,
+          "max": 0,
+          "status": "fail",
+          "detail": "Remove: Reporting, PHISHING, TRAINING",
+          "rogue_names": [
+            "Reporting",
+            "PHISHING",
+            "TRAINING"
+          ]
+        },
+        "active_phishing_campaign": {
+          "score": 20,
+          "max": 20,
+          "status": "pass",
+          "detail": "3 active phishing campaign(s)"
+        },
+        "active_training_campaign": {
+          "score": 0,
+          "max": 15,
+          "status": "fail",
+          "detail": "No active training campaigns"
+        }
+      },
+      "classified_groups": {
+        "Manager": [
+          {
+            "id": 6578493,
+            "name": "KnowBe4 - Manager",
+            "member_count": 1
+          }
+        ],
+        "Phishing": [
+          {
+            "id": 6573599,
+            "name": "KnowBe4 - Phishing",
+            "member_count": 43
+          }
+        ],
+        "Training": [
+          {
+            "id": 6573597,
+            "name": "KnowBe4 - Training",
+            "member_count": 43
+          }
+        ],
+        "Unclassified": [
+          {
+            "id": 6296729,
+            "name": "Reporting",
+            "member_count": 1
+          },
+          {
+            "id": 6440880,
+            "name": "PHISHING",
+            "member_count": 43
+          },
+          {
+            "id": 6440883,
+            "name": "TRAINING",
+            "member_count": 43
+          }
+        ]
+      },
+      "raw_groups": [
+        {
+          "id": 6296729,
+          "name": "Reporting",
+          "member_count": 1
+        },
+        {
+          "id": 6440880,
+          "name": "PHISHING",
+          "member_count": 43
+        },
+        {
+          "id": 6440883,
+          "name": "TRAINING",
+          "member_count": 43
+        },
+        {
+          "id": 6573597,
+          "name": "KnowBe4 - Training",
+          "member_count": 43
+        },
+        {
+          "id": 6573599,
+          "name": "KnowBe4 - Phishing",
+          "member_count": 43
+        },
+        {
+          "id": 6578493,
+          "name": "KnowBe4 - Manager",
+          "member_count": 1
+        }
+      ],
+      "phishing_campaigns_count": 3,
+      "training_campaigns_count": 8,
+      "drift": {
+        "new_groups": [],
+        "deleted_groups": [],
+        "member_changes": [],
+        "new_client": false
+      },
+      "audited_at": "2026-03-30T19:41:17.971353"
+    },
+    {
+      "name": "Chris Soleau and Associates",
+      "score": 60,
+      "status": "yellow",
+      "score_breakdown": {
+        "all_group_types_present": {
+          "score": 40,
+          "max": 40,
+          "status": "pass",
+          "detail": "All 3 group types found"
+        },
+        "no_empty_groups": {
+          "score": 0,
+          "max": 25,
+          "status": "fail",
+          "detail": "Manager group 'KnowBe4 - Manager' has 2 members (expected 1)"
+        },
+        "unauthorized_groups": {
+          "score": 0,
+          "max": 0,
+          "status": "pass",
+          "detail": "No unauthorized groups",
+          "rogue_names": []
+        },
+        "active_phishing_campaign": {
+          "score": 20,
+          "max": 20,
+          "status": "pass",
+          "detail": "1 active phishing campaign(s)"
+        },
+        "active_training_campaign": {
+          "score": 0,
+          "max": 15,
+          "status": "fail",
+          "detail": "No active training campaigns"
+        }
+      },
+      "classified_groups": {
+        "Manager": [
+          {
+            "id": 7212574,
+            "name": "KnowBe4 - Manager",
+            "member_count": 2
+          }
+        ],
+        "Phishing": [
+          {
+            "id": 7212329,
+            "name": "KnowBe4 - Phishing",
+            "member_count": 6
+          }
+        ],
+        "Training": [
+          {
+            "id": 7212328,
+            "name": "KnowBe4 - Training",
+            "member_count": 6
+          }
+        ],
+        "Unclassified": []
+      },
+      "raw_groups": [
+        {
+          "id": 7212328,
+          "name": "KnowBe4 - Training",
+          "member_count": 6
+        },
+        {
+          "id": 7212329,
+          "name": "KnowBe4 - Phishing",
+          "member_count": 6
+        },
+        {
+          "id": 7212574,
+          "name": "KnowBe4 - Manager",
+          "member_count": 2
+        }
+      ],
+      "phishing_campaigns_count": 1,
+      "training_campaigns_count": 0,
+      "drift": {
+        "new_groups": [],
+        "deleted_groups": [],
+        "member_changes": [],
+        "new_client": false
+      },
+      "audited_at": "2026-03-30T19:41:26.691075"
+    },
+    {
+      "name": "Community Child Guidance Clinic",
+      "score": 72,
+      "status": "yellow",
+      "score_breakdown": {
+        "all_group_types_present": {
+          "score": 27,
+          "max": 40,
+          "status": "warn",
+          "detail": "Missing: Training"
+        },
+        "no_empty_groups": {
+          "score": 25,
+          "max": 25,
+          "status": "pass",
+          "detail": "No empty groups, manager count OK"
+        },
+        "unauthorized_groups": {
+          "score": 0,
+          "max": 0,
+          "status": "pass",
+          "detail": "No unauthorized groups",
+          "rogue_names": []
+        },
+        "active_phishing_campaign": {
+          "score": 20,
+          "max": 20,
+          "status": "pass",
+          "detail": "2 active phishing campaign(s)"
+        },
+        "active_training_campaign": {
+          "score": 0,
+          "max": 15,
+          "status": "fail",
+          "detail": "No active training campaigns"
+        }
+      },
+      "classified_groups": {
+        "Manager": [
+          {
+            "id": 6492083,
+            "name": "KnowBe4 - Manager",
+            "member_count": 1
+          }
+        ],
+        "Phishing": [
+          {
+            "id": 6492044,
+            "name": "KnowBe4 - Phishing",
+            "member_count": 98
+          }
+        ],
+        "Training": [],
+        "Unclassified": []
+      },
+      "raw_groups": [
+        {
+          "id": 6492044,
+          "name": "KnowBe4 - Phishing",
+          "member_count": 98
+        },
+        {
+          "id": 6492083,
+          "name": "KnowBe4 - Manager",
+          "member_count": 1
+        }
+      ],
+      "phishing_campaigns_count": 2,
+      "training_campaigns_count": 4,
+      "drift": {
+        "new_groups": [],
+        "deleted_groups": [],
+        "member_changes": [],
+        "new_client": false
+      },
+      "audited_at": "2026-03-30T19:41:29.444136"
+    },
+    {
+      "name": "Duval Precision Grinding",
+      "score": 60,
+      "status": "yellow",
+      "score_breakdown": {
+        "all_group_types_present": {
+          "score": 40,
+          "max": 40,
+          "status": "pass",
+          "detail": "All 3 group types found"
+        },
+        "no_empty_groups": {
+          "score": 0,
+          "max": 25,
+          "status": "fail",
+          "detail": "Manager group 'KnowBe4 - Manager' has 2 members (expected 1)"
+        },
+        "unauthorized_groups": {
+          "score": 0,
+          "max": 0,
+          "status": "pass",
+          "detail": "No unauthorized groups",
+          "rogue_names": []
+        },
+        "active_phishing_campaign": {
+          "score": 20,
+          "max": 20,
+          "status": "pass",
+          "detail": "1 active phishing campaign(s)"
+        },
+        "active_training_campaign": {
+          "score": 0,
+          "max": 15,
+          "status": "fail",
+          "detail": "No active training campaigns"
+        }
+      },
+      "classified_groups": {
+        "Manager": [
+          {
+            "id": 7280780,
+            "name": "KnowBe4 - Manager",
+            "member_count": 2
+          }
+        ],
+        "Phishing": [
+          {
+            "id": 7280779,
+            "name": "KnowBe4 - Phishing",
+            "member_count": 8
+          }
+        ],
+        "Training": [
+          {
+            "id": 7280781,
+            "name": "KnowBe4 - Training",
+            "member_count": 8
+          }
+        ],
+        "Unclassified": []
+      },
+      "raw_groups": [
+        {
+          "id": 7280779,
+          "name": "KnowBe4 - Phishing",
+          "member_count": 8
+        },
+        {
+          "id": 7280780,
+          "name": "KnowBe4 - Manager",
+          "member_count": 2
+        },
+        {
+          "id": 7280781,
+          "name": "KnowBe4 - Training",
+          "member_count": 8
+        }
+      ],
+      "phishing_campaigns_count": 1,
+      "training_campaigns_count": 0,
+      "drift": {
+        "new_groups": [],
+        "deleted_groups": [],
+        "member_changes": [],
+        "new_client": false
+      },
+      "audited_at": "2026-03-30T19:41:38.300115"
+    },
+    {
+      "name": "Fallon Dental Arts",
+      "score": 75,
+      "status": "yellow",
+      "score_breakdown": {
+        "all_group_types_present": {
+          "score": 40,
+          "max": 40,
+          "status": "pass",
+          "detail": "All 3 group types found"
+        },
+        "no_empty_groups": {
+          "score": 25,
+          "max": 25,
+          "status": "pass",
+          "detail": "No empty groups, manager count OK"
+        },
+        "unauthorized_groups": {
+          "score": -10,
+          "max": 0,
+          "status": "fail",
+          "detail": "Remove: Manager",
+          "rogue_names": [
+            "Manager"
+          ]
+        },
+        "active_phishing_campaign": {
+          "score": 20,
+          "max": 20,
+          "status": "pass",
+          "detail": "2 active phishing campaign(s)"
+        },
+        "active_training_campaign": {
+          "score": 0,
+          "max": 15,
+          "status": "fail",
+          "detail": "No active training campaigns"
+        }
+      },
+      "classified_groups": {
+        "Manager": [
+          {
+            "id": 6504934,
+            "name": "KnowBe4 - Manager",
+            "member_count": 1
+          }
+        ],
+        "Phishing": [
+          {
+            "id": 6504933,
+            "name": "KnowBe4 - Phishing",
+            "member_count": 4
+          }
+        ],
+        "Training": [
+          {
+            "id": 6504932,
+            "name": "KnowBe4 - Training",
+            "member_count": 4
+          }
+        ],
+        "Unclassified": [
+          {
+            "id": 6403974,
+            "name": "Manager",
+            "member_count": 1
+          }
+        ]
+      },
+      "raw_groups": [
+        {
+          "id": 6403974,
+          "name": "Manager",
+          "member_count": 1
+        },
+        {
+          "id": 6504932,
+          "name": "KnowBe4 - Training",
+          "member_count": 4
+        },
+        {
+          "id": 6504933,
+          "name": "KnowBe4 - Phishing",
+          "member_count": 4
+        },
+        {
+          "id": 6504934,
+          "name": "KnowBe4 - Manager",
+          "member_count": 1
+        }
+      ],
+      "phishing_campaigns_count": 2,
+      "training_campaigns_count": 5,
+      "drift": {
+        "new_groups": [],
+        "deleted_groups": [],
+        "member_changes": [],
+        "new_client": false
+      },
+      "audited_at": "2026-03-30T19:41:49.922013"
+    },
+    {
+      "name": "Gauthier Therrien Financial Partners",
+      "score": 55,
+      "status": "yellow",
+      "score_breakdown": {
+        "all_group_types_present": {
+          "score": 40,
+          "max": 40,
+          "status": "pass",
+          "detail": "All 3 group types found"
+        },
+        "no_empty_groups": {
+          "score": 25,
+          "max": 25,
+          "status": "pass",
+          "detail": "No empty groups, manager count OK"
+        },
+        "unauthorized_groups": {
+          "score": -30,
+          "max": 0,
+          "status": "fail",
+          "detail": "Remove: Phishing, Training, Manager",
+          "rogue_names": [
+            "Phishing",
+            "Training",
+            "Manager"
+          ]
+        },
+        "active_phishing_campaign": {
+          "score": 20,
+          "max": 20,
+          "status": "pass",
+          "detail": "2 active phishing campaign(s)"
+        },
+        "active_training_campaign": {
+          "score": 0,
+          "max": 15,
+          "status": "fail",
+          "detail": "No active training campaigns"
+        }
+      },
+      "classified_groups": {
+        "Manager": [
+          {
+            "id": 6598724,
+            "name": "KnowBe4 - Manager",
+            "member_count": 1
+          }
+        ],
+        "Phishing": [
+          {
+            "id": 6598723,
+            "name": "KnowBe4 - Phishing",
+            "member_count": 2
+          }
+        ],
+        "Training": [
+          {
+            "id": 6598725,
+            "name": "KnowBe4 - Training",
+            "member_count": 2
+          }
+        ],
+        "Unclassified": [
+          {
+            "id": 6405199,
+            "name": "Phishing",
+            "member_count": 1
+          },
+          {
+            "id": 6405201,
+            "name": "Training",
+            "member_count": 1
+          },
+          {
+            "id": 6405238,
+            "name": "Manager",
+            "member_count": 1
+          }
+        ]
+      },
+      "raw_groups": [
+        {
+          "id": 6405199,
+          "name": "Phishing",
+          "member_count": 1
+        },
+        {
+          "id": 6405201,
+          "name": "Training",
+          "member_count": 1
+        },
+        {
+          "id": 6405238,
+          "name": "Manager",
+          "member_count": 1
+        },
+        {
+          "id": 6598723,
+          "name": "KnowBe4 - Phishing",
+          "member_count": 2
+        },
+        {
+          "id": 6598724,
+          "name": "KnowBe4 - Manager",
+          "member_count": 1
+        },
+        {
+          "id": 6598725,
+          "name": "KnowBe4 - Training",
+          "member_count": 2
+        }
+      ],
+      "phishing_campaigns_count": 2,
+      "training_campaigns_count": 4,
+      "drift": {
+        "new_groups": [],
+        "deleted_groups": [],
+        "member_changes": [],
+        "new_client": false
+      },
+      "audited_at": "2026-03-30T19:41:58.236556"
+    },
+    {
+      "name": "Gillis Insurance Agency",
+      "score": 55,
+      "status": "yellow",
+      "score_breakdown": {
+        "all_group_types_present": {
+          "score": 40,
+          "max": 40,
+          "status": "pass",
+          "detail": "All 3 group types found"
+        },
+        "no_empty_groups": {
+          "score": 25,
+          "max": 25,
+          "status": "pass",
+          "detail": "No empty groups, manager count OK"
+        },
+        "unauthorized_groups": {
+          "score": -30,
+          "max": 0,
+          "status": "fail",
+          "detail": "Remove: PHISHING, Training, Reporting",
+          "rogue_names": [
+            "PHISHING",
+            "Training",
+            "Reporting"
+          ]
+        },
+        "active_phishing_campaign": {
+          "score": 20,
+          "max": 20,
+          "status": "pass",
+          "detail": "2 active phishing campaign(s)"
+        },
+        "active_training_campaign": {
+          "score": 0,
+          "max": 15,
+          "status": "fail",
+          "detail": "No active training campaigns"
+        }
+      },
+      "classified_groups": {
+        "Manager": [
+          {
+            "id": 6598710,
+            "name": "KnowBe4 - Manager",
+            "member_count": 1
+          }
+        ],
+        "Phishing": [
+          {
+            "id": 6598708,
+            "name": "KnowBe4 - Phishing",
+            "member_count": 3
+          }
+        ],
+        "Training": [
+          {
+            "id": 6598709,
+            "name": "KnowBe4 - Training",
+            "member_count": 3
+          }
+        ],
+        "Unclassified": [
+          {
+            "id": 6370337,
+            "name": "PHISHING",
+            "member_count": 3
+          },
+          {
+            "id": 6370342,
+            "name": "Training",
+            "member_count": 3
+          },
+          {
+            "id": 6370602,
+            "name": "Reporting",
+            "member_count": 0
+          }
+        ]
+      },
+      "raw_groups": [
+        {
+          "id": 6370337,
+          "name": "PHISHING",
+          "member_count": 3
+        },
+        {
+          "id": 6370342,
+          "name": "Training",
+          "member_count": 3
+        },
+        {
+          "id": 6370602,
+          "name": "Reporting",
+          "member_count": 0
+        },
+        {
+          "id": 6598708,
+          "name": "KnowBe4 - Phishing",
+          "member_count": 3
+        },
+        {
+          "id": 6598709,
+          "name": "KnowBe4 - Training",
+          "member_count": 3
+        },
+        {
+          "id": 6598710,
+          "name": "KnowBe4 - Manager",
+          "member_count": 1
+        }
+      ],
+      "phishing_campaigns_count": 2,
+      "training_campaigns_count": 6,
+      "drift": {
+        "new_groups": [],
+        "deleted_groups": [],
+        "member_changes": [],
+        "new_client": false
+      },
+      "audited_at": "2026-03-30T19:42:01.626667"
+    },
+    {
+      "name": "Harber Brothers",
+      "score": 60,
+      "status": "yellow",
+      "score_breakdown": {
+        "all_group_types_present": {
+          "score": 40,
+          "max": 40,
+          "status": "pass",
+          "detail": "All 3 group types found"
+        },
+        "no_empty_groups": {
+          "score": 0,
+          "max": 25,
+          "status": "fail",
+          "detail": "Manager group 'KnowBe4 - Manager' has 2 members (expected 1)"
+        },
+        "unauthorized_groups": {
+          "score": 0,
+          "max": 0,
+          "status": "pass",
+          "detail": "No unauthorized groups",
+          "rogue_names": []
+        },
+        "active_phishing_campaign": {
+          "score": 20,
+          "max": 20,
+          "status": "pass",
+          "detail": "1 active phishing campaign(s)"
+        },
+        "active_training_campaign": {
+          "score": 0,
+          "max": 15,
+          "status": "fail",
+          "detail": "No active training campaigns"
+        }
+      },
+      "classified_groups": {
+        "Manager": [
+          {
+            "id": 6830580,
+            "name": "KnowBe4 - Manager",
+            "member_count": 2
+          }
+        ],
+        "Phishing": [
+          {
+            "id": 6830578,
+            "name": "KnowBe4 - Phishing",
+            "member_count": 6
+          }
+        ],
+        "Training": [
+          {
+            "id": 6830579,
+            "name": "KnowBe4 - Training",
+            "member_count": 6
+          }
+        ],
+        "Unclassified": []
+      },
+      "raw_groups": [
+        {
+          "id": 6830578,
+          "name": "KnowBe4 - Phishing",
+          "member_count": 6
+        },
+        {
+          "id": 6830579,
+          "name": "KnowBe4 - Training",
+          "member_count": 6
+        },
+        {
+          "id": 6830580,
+          "name": "KnowBe4 - Manager",
+          "member_count": 2
+        }
+      ],
+      "phishing_campaigns_count": 1,
+      "training_campaigns_count": 1,
+      "drift": {
+        "new_groups": [],
+        "deleted_groups": [],
+        "member_changes": [],
+        "new_client": false
+      },
+      "audited_at": "2026-03-30T19:42:04.082256"
+    },
+    {
+      "name": "Integrity Veterinary Center",
+      "score": 60,
+      "status": "yellow",
+      "score_breakdown": {
+        "all_group_types_present": {
+          "score": 40,
+          "max": 40,
+          "status": "pass",
+          "detail": "All 3 group types found"
+        },
+        "no_empty_groups": {
+          "score": 0,
+          "max": 25,
+          "status": "fail",
+          "detail": "Manager group 'KnowBe4 - Manager' has 2 members (expected 1)"
+        },
+        "unauthorized_groups": {
+          "score": 0,
+          "max": 0,
+          "status": "pass",
+          "detail": "No unauthorized groups",
+          "rogue_names": []
+        },
+        "active_phishing_campaign": {
+          "score": 20,
+          "max": 20,
+          "status": "pass",
+          "detail": "1 active phishing campaign(s)"
+        },
+        "active_training_campaign": {
+          "score": 0,
+          "max": 15,
+          "status": "fail",
+          "detail": "No active training campaigns"
+        }
+      },
+      "classified_groups": {
+        "Manager": [
+          {
+            "id": 7291692,
+            "name": "KnowBe4 - Manager",
+            "member_count": 2
+          }
+        ],
+        "Phishing": [
+          {
+            "id": 7291693,
+            "name": "KnowBe4 - Phishing",
+            "member_count": 15
+          }
+        ],
+        "Training": [
+          {
+            "id": 7291694,
+            "name": "KnowBe4 - Training",
+            "member_count": 15
+          }
+        ],
+        "Unclassified": []
+      },
+      "raw_groups": [
+        {
+          "id": 7291692,
+          "name": "KnowBe4 - Manager",
+          "member_count": 2
+        },
+        {
+          "id": 7291693,
+          "name": "KnowBe4 - Phishing",
+          "member_count": 15
+        },
+        {
+          "id": 7291694,
+          "name": "KnowBe4 - Training",
+          "member_count": 15
+        }
+      ],
+      "phishing_campaigns_count": 1,
+      "training_campaigns_count": 3,
+      "drift": {
+        "new_groups": [],
+        "deleted_groups": [],
+        "member_changes": [],
+        "new_client": false
+      },
+      "audited_at": "2026-03-30T19:42:09.351493"
+    },
+    {
+      "name": "Next Gen Roofing",
+      "score": 55,
+      "status": "yellow",
+      "score_breakdown": {
+        "all_group_types_present": {
+          "score": 40,
+          "max": 40,
+          "status": "pass",
+          "detail": "All 3 group types found"
+        },
+        "no_empty_groups": {
+          "score": 25,
+          "max": 25,
+          "status": "pass",
+          "detail": "No empty groups, manager count OK"
+        },
+        "unauthorized_groups": {
+          "score": -30,
+          "max": 0,
+          "status": "fail",
+          "detail": "Remove: PHISHING, Training, Reports",
+          "rogue_names": [
+            "PHISHING",
+            "Training",
+            "Reports"
+          ]
+        },
+        "active_phishing_campaign": {
+          "score": 20,
+          "max": 20,
+          "status": "pass",
+          "detail": "2 active phishing campaign(s)"
+        },
+        "active_training_campaign": {
+          "score": 0,
+          "max": 15,
+          "status": "fail",
+          "detail": "No active training campaigns"
+        }
+      },
+      "classified_groups": {
+        "Manager": [
+          {
+            "id": 6555189,
+            "name": "KnowBe4 - Manager",
+            "member_count": 1
+          }
+        ],
+        "Phishing": [
+          {
+            "id": 6555187,
+            "name": "KnowBe4 - Phishing",
+            "member_count": 12
+          }
+        ],
+        "Training": [
+          {
+            "id": 6555188,
+            "name": "KnowBe4 - Training",
+            "member_count": 12
+          }
+        ],
+        "Unclassified": [
+          {
+            "id": 6434200,
+            "name": "PHISHING",
+            "member_count": 11
+          },
+          {
+            "id": 6434258,
+            "name": "Training",
+            "member_count": 11
+          },
+          {
+            "id": 6434274,
+            "name": "Reports",
+            "member_count": 1
+          }
+        ]
+      },
+      "raw_groups": [
+        {
+          "id": 6434200,
+          "name": "PHISHING",
+          "member_count": 11
+        },
+        {
+          "id": 6434258,
+          "name": "Training",
+          "member_count": 11
+        },
+        {
+          "id": 6434274,
+          "name": "Reports",
+          "member_count": 1
+        },
+        {
+          "id": 6555187,
+          "name": "KnowBe4 - Phishing",
+          "member_count": 12
+        },
+        {
+          "id": 6555188,
+          "name": "KnowBe4 - Training",
+          "member_count": 12
+        },
+        {
+          "id": 6555189,
+          "name": "KnowBe4 - Manager",
+          "member_count": 1
+        }
+      ],
+      "phishing_campaigns_count": 2,
+      "training_campaigns_count": 5,
+      "drift": {
+        "new_groups": [],
+        "deleted_groups": [],
+        "member_changes": [],
+        "new_client": false
+      },
+      "audited_at": "2026-03-30T19:42:24.256803"
+    },
+    {
+      "name": "Sypek Law and Insurance",
+      "score": 55,
+      "status": "yellow",
+      "score_breakdown": {
+        "all_group_types_present": {
+          "score": 40,
+          "max": 40,
+          "status": "pass",
+          "detail": "All 3 group types found"
+        },
+        "no_empty_groups": {
+          "score": 25,
+          "max": 25,
+          "status": "pass",
+          "detail": "No empty groups, manager count OK"
+        },
+        "unauthorized_groups": {
+          "score": -30,
+          "max": 0,
+          "status": "fail",
+          "detail": "Remove: PHISHING, TRAINING, Manager",
+          "rogue_names": [
+            "PHISHING",
+            "TRAINING",
+            "Manager"
+          ]
+        },
+        "active_phishing_campaign": {
+          "score": 20,
+          "max": 20,
+          "status": "pass",
+          "detail": "2 active phishing campaign(s)"
+        },
+        "active_training_campaign": {
+          "score": 0,
+          "max": 15,
+          "status": "fail",
+          "detail": "No active training campaigns"
+        }
+      },
+      "classified_groups": {
+        "Manager": [
+          {
+            "id": 6504950,
+            "name": "KnowBe4 - Manager",
+            "member_count": 1
+          }
+        ],
+        "Phishing": [
+          {
+            "id": 6504949,
+            "name": "KnowBe4 - Phishing",
+            "member_count": 3
+          }
+        ],
+        "Training": [
+          {
+            "id": 6504948,
+            "name": "KnowBe4 - Training",
+            "member_count": 3
+          }
+        ],
+        "Unclassified": [
+          {
+            "id": 6430970,
+            "name": "PHISHING",
+            "member_count": 3
+          },
+          {
+            "id": 6431102,
+            "name": "TRAINING",
+            "member_count": 3
+          },
+          {
+            "id": 6431134,
+            "name": "Manager",
+            "member_count": 0
+          }
+        ]
+      },
+      "raw_groups": [
+        {
+          "id": 6430970,
+          "name": "PHISHING",
+          "member_count": 3
+        },
+        {
+          "id": 6431102,
+          "name": "TRAINING",
+          "member_count": 3
+        },
+        {
+          "id": 6431134,
+          "name": "Manager",
+          "member_count": 0
+        },
+        {
+          "id": 6504948,
+          "name": "KnowBe4 - Training",
+          "member_count": 3
+        },
+        {
+          "id": 6504949,
+          "name": "KnowBe4 - Phishing",
+          "member_count": 3
+        },
+        {
+          "id": 6504950,
+          "name": "KnowBe4 - Manager",
+          "member_count": 1
+        }
+      ],
+      "phishing_campaigns_count": 2,
+      "training_campaigns_count": 5,
+      "drift": {
+        "new_groups": [],
+        "deleted_groups": [],
+        "member_changes": [],
+        "new_client": false
+      },
+      "audited_at": "2026-03-30T19:42:50.144054"
+    },
+    {
+      "name": "The Governer's Prevention Partnership",
+      "score": 50,
+      "status": "yellow",
+      "score_breakdown": {
+        "all_group_types_present": {
+          "score": 40,
+          "max": 40,
+          "status": "pass",
+          "detail": "All 3 group types found"
+        },
+        "no_empty_groups": {
+          "score": 0,
+          "max": 25,
+          "status": "fail",
+          "detail": "Manager group 'KnowBe4 - Manager' has 2 members (expected 1)"
+        },
+        "unauthorized_groups": {
+          "score": -10,
+          "max": 0,
+          "status": "fail",
+          "detail": "Remove: Manager",
+          "rogue_names": [
+            "Manager"
+          ]
+        },
+        "active_phishing_campaign": {
+          "score": 20,
+          "max": 20,
+          "status": "pass",
+          "detail": "2 active phishing campaign(s)"
+        },
+        "active_training_campaign": {
+          "score": 0,
+          "max": 15,
+          "status": "fail",
+          "detail": "No active training campaigns"
+        }
+      },
+      "classified_groups": {
+        "Manager": [
+          {
+            "id": 6599104,
+            "name": "KnowBe4 - Manager",
+            "member_count": 2
+          }
+        ],
+        "Phishing": [
+          {
+            "id": 6530971,
+            "name": "KnowBe4 - Phishing",
+            "member_count": 16
+          }
+        ],
+        "Training": [
+          {
+            "id": 6530972,
+            "name": "KnowBe4 - Training",
+            "member_count": 14
+          }
+        ],
+        "Unclassified": [
+          {
+            "id": 5263818,
+            "name": "Manager",
+            "member_count": 2
+          }
+        ]
+      },
+      "raw_groups": [
+        {
+          "id": 5263818,
+          "name": "Manager",
+          "member_count": 2
+        },
+        {
+          "id": 6530971,
+          "name": "KnowBe4 - Phishing",
+          "member_count": 16
+        },
+        {
+          "id": 6530972,
+          "name": "KnowBe4 - Training",
+          "member_count": 14
+        },
+        {
+          "id": 6599104,
+          "name": "KnowBe4 - Manager",
+          "member_count": 2
+        }
+      ],
+      "phishing_campaigns_count": 2,
+      "training_campaigns_count": 8,
+      "drift": {
+        "new_groups": [],
+        "deleted_groups": [],
+        "member_changes": [],
+        "new_client": false
+      },
+      "audited_at": "2026-03-30T19:42:56.682712"
+    },
+    {
+      "name": "Adhesive Applications",
+      "score": 85,
+      "status": "green",
+      "score_breakdown": {
+        "all_group_types_present": {
+          "score": 40,
+          "max": 40,
+          "status": "pass",
+          "detail": "All 3 group types found"
+        },
+        "no_empty_groups": {
+          "score": 25,
+          "max": 25,
+          "status": "pass",
+          "detail": "No empty groups, manager count OK"
+        },
+        "unauthorized_groups": {
+          "score": 0,
+          "max": 0,
+          "status": "pass",
+          "detail": "No unauthorized groups",
+          "rogue_names": []
+        },
+        "active_phishing_campaign": {
+          "score": 20,
+          "max": 20,
+          "status": "pass",
+          "detail": "2 active phishing campaign(s)"
+        },
+        "active_training_campaign": {
+          "score": 0,
+          "max": 15,
+          "status": "fail",
+          "detail": "No active training campaigns"
+        }
+      },
+      "classified_groups": {
+        "Manager": [
+          {
+            "id": 6441257,
+            "name": "KnowBe4 - Manager",
+            "member_count": 1
+          }
+        ],
+        "Phishing": [
+          {
+            "id": 7288179,
+            "name": "KnowBe4 - Phishing",
+            "member_count": 77
+          }
+        ],
+        "Training": [
+          {
+            "id": 7288180,
+            "name": "KnowBe4 - Training",
+            "member_count": 77
+          }
+        ],
+        "Unclassified": []
+      },
+      "raw_groups": [
+        {
+          "id": 6441257,
+          "name": "KnowBe4 - Manager",
+          "member_count": 1
+        },
+        {
+          "id": 7288179,
+          "name": "KnowBe4 - Phishing",
+          "member_count": 77
+        },
+        {
+          "id": 7288180,
+          "name": "KnowBe4 - Training",
+          "member_count": 77
+        }
+      ],
+      "phishing_campaigns_count": 2,
+      "training_campaigns_count": 4,
+      "drift": {
+        "new_groups": [],
+        "deleted_groups": [],
+        "member_changes": [],
+        "new_client": false
+      },
+      "audited_at": "2026-03-30T19:41:04.017490"
+    },
+    {
+      "name": "Agnoli Sign",
+      "score": 85,
+      "status": "green",
+      "score_breakdown": {
+        "all_group_types_present": {
+          "score": 40,
+          "max": 40,
+          "status": "pass",
+          "detail": "All 3 group types found"
+        },
+        "no_empty_groups": {
+          "score": 25,
+          "max": 25,
+          "status": "pass",
+          "detail": "No empty groups, manager count OK"
+        },
+        "unauthorized_groups": {
+          "score": 0,
+          "max": 0,
+          "status": "pass",
+          "detail": "No unauthorized groups",
+          "rogue_names": []
+        },
+        "active_phishing_campaign": {
+          "score": 20,
+          "max": 20,
+          "status": "pass",
+          "detail": "3 active phishing campaign(s)"
+        },
+        "active_training_campaign": {
+          "score": 0,
+          "max": 15,
+          "status": "fail",
+          "detail": "No active training campaigns"
+        }
+      },
+      "classified_groups": {
+        "Manager": [
+          {
+            "id": 6577970,
+            "name": "KnowBe4 - Manager",
+            "member_count": 1
+          }
+        ],
+        "Phishing": [
+          {
+            "id": 6572771,
+            "name": "KnowBe4 - Phishing",
+            "member_count": 11
+          }
+        ],
+        "Training": [
+          {
+            "id": 6572770,
+            "name": "KnowBe4 - Training",
+            "member_count": 11
+          }
+        ],
+        "Unclassified": []
+      },
+      "raw_groups": [
+        {
+          "id": 6572770,
+          "name": "KnowBe4 - Training",
+          "member_count": 11
+        },
+        {
+          "id": 6572771,
+          "name": "KnowBe4 - Phishing",
+          "member_count": 11
+        },
+        {
+          "id": 6577970,
+          "name": "KnowBe4 - Manager",
+          "member_count": 1
+        }
+      ],
+      "phishing_campaigns_count": 3,
+      "training_campaigns_count": 8,
+      "drift": {
+        "new_groups": [],
+        "deleted_groups": [],
+        "member_changes": [],
+        "new_client": false
+      },
+      "audited_at": "2026-03-30T19:41:08.505279"
+    },
+    {
+      "name": "Amherst Cinema",
+      "score": 85,
+      "status": "green",
+      "score_breakdown": {
+        "all_group_types_present": {
+          "score": 40,
+          "max": 40,
+          "status": "pass",
+          "detail": "All 3 group types found"
+        },
+        "no_empty_groups": {
+          "score": 25,
+          "max": 25,
+          "status": "pass",
+          "detail": "No empty groups, manager count OK"
+        },
+        "unauthorized_groups": {
+          "score": 0,
+          "max": 0,
+          "status": "pass",
+          "detail": "No unauthorized groups",
+          "rogue_names": []
+        },
+        "active_phishing_campaign": {
+          "score": 20,
+          "max": 20,
+          "status": "pass",
+          "detail": "3 active phishing campaign(s)"
+        },
+        "active_training_campaign": {
+          "score": 0,
+          "max": 15,
+          "status": "fail",
+          "detail": "No active training campaigns"
+        }
+      },
+      "classified_groups": {
+        "Manager": [
+          {
+            "id": 6578065,
+            "name": "KnowBe4 - Manager",
+            "member_count": 1
+          }
+        ],
+        "Phishing": [
+          {
+            "id": 6578044,
+            "name": "KnowBe4 - Phishing",
+            "member_count": 10
+          }
+        ],
+        "Training": [
+          {
+            "id": 6578043,
+            "name": "KnowBe4 - Training",
+            "member_count": 10
+          }
+        ],
+        "Unclassified": []
+      },
+      "raw_groups": [
+        {
+          "id": 6578043,
+          "name": "KnowBe4 - Training",
+          "member_count": 10
+        },
+        {
+          "id": 6578044,
+          "name": "KnowBe4 - Phishing",
+          "member_count": 10
+        },
+        {
+          "id": 6578065,
+          "name": "KnowBe4 - Manager",
+          "member_count": 1
+        }
+      ],
+      "phishing_campaigns_count": 3,
+      "training_campaigns_count": 10,
+      "drift": {
+        "new_groups": [],
+        "deleted_groups": [],
+        "member_changes": [],
+        "new_client": false
+      },
+      "audited_at": "2026-03-30T19:41:11.721539"
+    },
+    {
+      "name": "Barnowl Advisory Group",
+      "score": 85,
+      "status": "green",
+      "score_breakdown": {
+        "all_group_types_present": {
+          "score": 40,
+          "max": 40,
+          "status": "pass",
+          "detail": "All 3 group types found"
+        },
+        "no_empty_groups": {
+          "score": 25,
+          "max": 25,
+          "status": "pass",
+          "detail": "No empty groups, manager count OK"
+        },
+        "unauthorized_groups": {
+          "score": 0,
+          "max": 0,
+          "status": "pass",
+          "detail": "No unauthorized groups",
+          "rogue_names": []
+        },
+        "active_phishing_campaign": {
+          "score": 20,
+          "max": 20,
+          "status": "pass",
+          "detail": "1 active phishing campaign(s)"
+        },
+        "active_training_campaign": {
+          "score": 0,
+          "max": 15,
+          "status": "fail",
+          "detail": "No active training campaigns"
+        }
+      },
+      "classified_groups": {
+        "Manager": [
+          {
+            "id": 7280357,
+            "name": "KnowBe4 - Manager",
+            "member_count": 1
+          }
+        ],
+        "Phishing": [
+          {
+            "id": 7280358,
+            "name": "KnowBe4 - Phishing",
+            "member_count": 4
+          }
+        ],
+        "Training": [
+          {
+            "id": 7280359,
+            "name": "KnowBe4 - Training",
+            "member_count": 4
+          }
+        ],
+        "Unclassified": []
+      },
+      "raw_groups": [
+        {
+          "id": 7280357,
+          "name": "KnowBe4 - Manager",
+          "member_count": 1
+        },
+        {
+          "id": 7280358,
+          "name": "KnowBe4 - Phishing",
+          "member_count": 4
+        },
+        {
+          "id": 7280359,
+          "name": "KnowBe4 - Training",
+          "member_count": 4
+        }
+      ],
+      "phishing_campaigns_count": 1,
+      "training_campaigns_count": 0,
+      "drift": {
+        "new_groups": [],
+        "deleted_groups": [],
+        "member_changes": [],
+        "new_client": false
+      },
+      "audited_at": "2026-03-30T19:41:14.505132"
+    },
+    {
+      "name": "CG Family Foods",
+      "score": 85,
+      "status": "green",
+      "score_breakdown": {
+        "all_group_types_present": {
+          "score": 40,
+          "max": 40,
+          "status": "pass",
+          "detail": "All 3 group types found"
+        },
+        "no_empty_groups": {
+          "score": 25,
+          "max": 25,
+          "status": "pass",
+          "detail": "No empty groups, manager count OK"
+        },
+        "unauthorized_groups": {
+          "score": 0,
+          "max": 0,
+          "status": "pass",
+          "detail": "No unauthorized groups",
+          "rogue_names": []
+        },
+        "active_phishing_campaign": {
+          "score": 20,
+          "max": 20,
+          "status": "pass",
+          "detail": "2 active phishing campaign(s)"
+        },
+        "active_training_campaign": {
+          "score": 0,
+          "max": 15,
+          "status": "fail",
+          "detail": "No active training campaigns"
+        }
+      },
+      "classified_groups": {
+        "Manager": [
+          {
+            "id": 6578838,
+            "name": "KnowBe4 - Manager",
+            "member_count": 1
+          }
+        ],
+        "Phishing": [
+          {
+            "id": 6573660,
+            "name": "KnowBe4 - Phishing",
+            "member_count": 30
+          }
+        ],
+        "Training": [
+          {
+            "id": 6573658,
+            "name": "KnowBe4 - Training",
+            "member_count": 30
+          }
+        ],
+        "Unclassified": []
+      },
+      "raw_groups": [
+        {
+          "id": 6573658,
+          "name": "KnowBe4 - Training",
+          "member_count": 30
+        },
+        {
+          "id": 6573660,
+          "name": "KnowBe4 - Phishing",
+          "member_count": 30
+        },
+        {
+          "id": 6578838,
+          "name": "KnowBe4 - Manager",
+          "member_count": 1
+        }
+      ],
+      "phishing_campaigns_count": 2,
+      "training_campaigns_count": 10,
+      "drift": {
+        "new_groups": [],
+        "deleted_groups": [],
+        "member_changes": [],
+        "new_client": false
+      },
+      "audited_at": "2026-03-30T19:41:24.326146"
+    },
+    {
+      "name": "Carr Property",
+      "score": 85,
+      "status": "green",
+      "score_breakdown": {
+        "all_group_types_present": {
+          "score": 40,
+          "max": 40,
+          "status": "pass",
+          "detail": "All 3 group types found"
+        },
+        "no_empty_groups": {
+          "score": 25,
+          "max": 25,
+          "status": "pass",
+          "detail": "No empty groups, manager count OK"
+        },
+        "unauthorized_groups": {
+          "score": 0,
+          "max": 0,
+          "status": "pass",
+          "detail": "No unauthorized groups",
+          "rogue_names": []
+        },
+        "active_phishing_campaign": {
+          "score": 20,
+          "max": 20,
+          "status": "pass",
+          "detail": "2 active phishing campaign(s)"
+        },
+        "active_training_campaign": {
+          "score": 0,
+          "max": 15,
+          "status": "fail",
+          "detail": "No active training campaigns"
+        }
+      },
+      "classified_groups": {
+        "Manager": [
+          {
+            "id": 6578663,
+            "name": "KnowBe4 - Manager",
+            "member_count": 1
+          }
+        ],
+        "Phishing": [
+          {
+            "id": 6578664,
+            "name": "KnowBe4 - Phishing",
+            "member_count": 39
+          }
+        ],
+        "Training": [
+          {
+            "id": 6578662,
+            "name": "KnowBe4 - Training",
+            "member_count": 39
+          }
+        ],
+        "Unclassified": []
+      },
+      "raw_groups": [
+        {
+          "id": 6578662,
+          "name": "KnowBe4 - Training",
+          "member_count": 39
+        },
+        {
+          "id": 6578663,
+          "name": "KnowBe4 - Manager",
+          "member_count": 1
+        },
+        {
+          "id": 6578664,
+          "name": "KnowBe4 - Phishing",
+          "member_count": 39
+        }
+      ],
+      "phishing_campaigns_count": 2,
+      "training_campaigns_count": 7,
+      "drift": {
+        "new_groups": [],
+        "deleted_groups": [],
+        "member_changes": [],
+        "new_client": false
+      },
+      "audited_at": "2026-03-30T19:41:21.294090"
+    },
+    {
+      "name": "David J Decker CPA",
+      "score": 85,
+      "status": "green",
+      "score_breakdown": {
+        "all_group_types_present": {
+          "score": 40,
+          "max": 40,
+          "status": "pass",
+          "detail": "All 3 group types found"
+        },
+        "no_empty_groups": {
+          "score": 25,
+          "max": 25,
+          "status": "pass",
+          "detail": "No empty groups, manager count OK"
+        },
+        "unauthorized_groups": {
+          "score": 0,
+          "max": 0,
+          "status": "pass",
+          "detail": "No unauthorized groups",
+          "rogue_names": []
+        },
+        "active_phishing_campaign": {
+          "score": 20,
+          "max": 20,
+          "status": "pass",
+          "detail": "2 active phishing campaign(s)"
+        },
+        "active_training_campaign": {
+          "score": 0,
+          "max": 15,
+          "status": "fail",
+          "detail": "No active training campaigns"
+        }
+      },
+      "classified_groups": {
+        "Manager": [
+          {
+            "id": 6505003,
+            "name": "KnowBe4 - Manager",
+            "member_count": 1
+          }
+        ],
+        "Phishing": [
+          {
+            "id": 6505006,
+            "name": "KnowBe4 - Phishing",
+            "member_count": 2
+          }
+        ],
+        "Training": [
+          {
+            "id": 6505005,
+            "name": "KnowBe4 - Training",
+            "member_count": 2
+          }
+        ],
+        "Unclassified": []
+      },
+      "raw_groups": [
+        {
+          "id": 6505003,
+          "name": "KnowBe4 - Manager",
+          "member_count": 1
+        },
+        {
+          "id": 6505005,
+          "name": "KnowBe4 - Training",
+          "member_count": 2
+        },
+        {
+          "id": 6505006,
+          "name": "KnowBe4 - Phishing",
+          "member_count": 2
+        }
+      ],
+      "phishing_campaigns_count": 2,
+      "training_campaigns_count": 4,
+      "drift": {
+        "new_groups": [],
+        "deleted_groups": [],
+        "member_changes": [],
+        "new_client": false
+      },
+      "audited_at": "2026-03-30T19:41:35.214347"
+    },
+    {
+      "name": "Dwight Rudd Insurance",
+      "score": 85,
+      "status": "green",
+      "score_breakdown": {
+        "all_group_types_present": {
+          "score": 40,
+          "max": 40,
+          "status": "pass",
+          "detail": "All 3 group types found"
+        },
+        "no_empty_groups": {
+          "score": 25,
+          "max": 25,
+          "status": "pass",
+          "detail": "No empty groups, manager count OK"
+        },
+        "unauthorized_groups": {
+          "score": 0,
+          "max": 0,
+          "status": "pass",
+          "detail": "No unauthorized groups",
+          "rogue_names": []
+        },
+        "active_phishing_campaign": {
+          "score": 20,
+          "max": 20,
+          "status": "pass",
+          "detail": "4 active phishing campaign(s)"
+        },
+        "active_training_campaign": {
+          "score": 0,
+          "max": 15,
+          "status": "fail",
+          "detail": "No active training campaigns"
+        }
+      },
+      "classified_groups": {
+        "Manager": [
+          {
+            "id": 6580990,
+            "name": "KnowBe4 - Manager",
+            "member_count": 1
+          }
+        ],
+        "Phishing": [
+          {
+            "id": 6574220,
+            "name": "KnowBe4 - Phishing",
+            "member_count": 24
+          }
+        ],
+        "Training": [
+          {
+            "id": 6574221,
+            "name": "KnowBe4 - Training",
+            "member_count": 23
+          }
+        ],
+        "Unclassified": []
+      },
+      "raw_groups": [
+        {
+          "id": 6574220,
+          "name": "KnowBe4 - Phishing",
+          "member_count": 24
+        },
+        {
+          "id": 6574221,
+          "name": "KnowBe4 - Training",
+          "member_count": 23
+        },
+        {
+          "id": 6580990,
+          "name": "KnowBe4 - Manager",
+          "member_count": 1
+        }
+      ],
+      "phishing_campaigns_count": 4,
+      "training_campaigns_count": 10,
+      "drift": {
+        "new_groups": [],
+        "deleted_groups": [],
+        "member_changes": [],
+        "new_client": false
+      },
+      "audited_at": "2026-03-30T19:41:40.767475"
+    },
+    {
+      "name": "Employer's Association of the Northeast",
+      "score": 85,
+      "status": "green",
+      "score_breakdown": {
+        "all_group_types_present": {
+          "score": 40,
+          "max": 40,
+          "status": "pass",
+          "detail": "All 3 group types found"
+        },
+        "no_empty_groups": {
+          "score": 25,
+          "max": 25,
+          "status": "pass",
+          "detail": "No empty groups, manager count OK"
+        },
+        "unauthorized_groups": {
+          "score": 0,
+          "max": 0,
+          "status": "pass",
+          "detail": "No unauthorized groups",
+          "rogue_names": []
+        },
+        "active_phishing_campaign": {
+          "score": 20,
+          "max": 20,
+          "status": "pass",
+          "detail": "3 active phishing campaign(s)"
+        },
+        "active_training_campaign": {
+          "score": 0,
+          "max": 15,
+          "status": "fail",
+          "detail": "No active training campaigns"
+        }
+      },
+      "classified_groups": {
+        "Manager": [
+          {
+            "id": 6504916,
+            "name": "KnowBe4 - Manager",
+            "member_count": 1
+          }
+        ],
+        "Phishing": [
+          {
+            "id": 6504915,
+            "name": "KnowBe4 - Phishing",
+            "member_count": 32
+          }
+        ],
+        "Training": [
+          {
+            "id": 6504914,
+            "name": "KnowBe4 - Training",
+            "member_count": 30
+          }
+        ],
+        "Unclassified": []
+      },
+      "raw_groups": [
+        {
+          "id": 6504914,
+          "name": "KnowBe4 - Training",
+          "member_count": 30
+        },
+        {
+          "id": 6504915,
+          "name": "KnowBe4 - Phishing",
+          "member_count": 32
+        },
+        {
+          "id": 6504916,
+          "name": "KnowBe4 - Manager",
+          "member_count": 1
+        }
+      ],
+      "phishing_campaigns_count": 3,
+      "training_campaigns_count": 8,
+      "drift": {
+        "new_groups": [],
+        "deleted_groups": [],
+        "member_changes": [],
+        "new_client": false
+      },
+      "audited_at": "2026-03-30T19:41:43.873412"
+    },
+    {
+      "name": "Expressive Design Group",
+      "score": 85,
+      "status": "green",
+      "score_breakdown": {
+        "all_group_types_present": {
+          "score": 40,
+          "max": 40,
+          "status": "pass",
+          "detail": "All 3 group types found"
+        },
+        "no_empty_groups": {
+          "score": 25,
+          "max": 25,
+          "status": "pass",
+          "detail": "No empty groups, manager count OK"
+        },
+        "unauthorized_groups": {
+          "score": 0,
+          "max": 0,
+          "status": "pass",
+          "detail": "No unauthorized groups",
+          "rogue_names": []
+        },
+        "active_phishing_campaign": {
+          "score": 20,
+          "max": 20,
+          "status": "pass",
+          "detail": "4 active phishing campaign(s)"
+        },
+        "active_training_campaign": {
+          "score": 0,
+          "max": 15,
+          "status": "fail",
+          "detail": "No active training campaigns"
+        }
+      },
+      "classified_groups": {
+        "Manager": [
+          {
+            "id": 6580957,
+            "name": "KnowBe4 - Manager",
+            "member_count": 1
+          }
+        ],
+        "Phishing": [
+          {
+            "id": 6574239,
+            "name": "KnowBe4 - Phishing",
+            "member_count": 52
+          }
+        ],
+        "Training": [
+          {
+            "id": 6574240,
+            "name": "KnowBe4 - Training",
+            "member_count": 52
+          }
+        ],
+        "Unclassified": []
+      },
+      "raw_groups": [
+        {
+          "id": 6574239,
+          "name": "KnowBe4 - Phishing",
+          "member_count": 52
+        },
+        {
+          "id": 6574240,
+          "name": "KnowBe4 - Training",
+          "member_count": 52
+        },
+        {
+          "id": 6580957,
+          "name": "KnowBe4 - Manager",
+          "member_count": 1
+        }
+      ],
+      "phishing_campaigns_count": 4,
+      "training_campaigns_count": 10,
+      "drift": {
+        "new_groups": [],
+        "deleted_groups": [],
+        "member_changes": [],
+        "new_client": false
+      },
+      "audited_at": "2026-03-30T19:41:46.795916"
+    },
+    {
+      "name": "Fenton River Veterinary",
+      "score": 85,
+      "status": "green",
+      "score_breakdown": {
+        "all_group_types_present": {
+          "score": 40,
+          "max": 40,
+          "status": "pass",
+          "detail": "All 3 group types found"
+        },
+        "no_empty_groups": {
+          "score": 25,
+          "max": 25,
+          "status": "pass",
+          "detail": "No empty groups, manager count OK"
+        },
+        "unauthorized_groups": {
+          "score": 0,
+          "max": 0,
+          "status": "pass",
+          "detail": "No unauthorized groups",
+          "rogue_names": []
+        },
+        "active_phishing_campaign": {
+          "score": 20,
+          "max": 20,
+          "status": "pass",
+          "detail": "2 active phishing campaign(s)"
+        },
+        "active_training_campaign": {
+          "score": 0,
+          "max": 15,
+          "status": "fail",
+          "detail": "No active training campaigns"
+        }
+      },
+      "classified_groups": {
+        "Manager": [
+          {
+            "id": 6580986,
+            "name": "KnowBe4 - Manager",
+            "member_count": 1
+          }
+        ],
+        "Phishing": [
+          {
+            "id": 6574294,
+            "name": "KnowBe4 - Phishing",
+            "member_count": 68
+          }
+        ],
+        "Training": [
+          {
+            "id": 6574295,
+            "name": "KnowBe4 - Training",
+            "member_count": 68
+          }
+        ],
+        "Unclassified": []
+      },
+      "raw_groups": [
+        {
+          "id": 6574294,
+          "name": "KnowBe4 - Phishing",
+          "member_count": 68
+        },
+        {
+          "id": 6574295,
+          "name": "KnowBe4 - Training",
+          "member_count": 68
+        },
+        {
+          "id": 6580986,
+          "name": "KnowBe4 - Manager",
+          "member_count": 1
+        }
+      ],
+      "phishing_campaigns_count": 2,
+      "training_campaigns_count": 8,
+      "drift": {
+        "new_groups": [],
+        "deleted_groups": [],
+        "member_changes": [],
+        "new_client": false
+      },
+      "audited_at": "2026-03-30T19:41:53.005603"
+    },
+    {
+      "name": "Florence Family Dentistry",
+      "score": 85,
+      "status": "green",
+      "score_breakdown": {
+        "all_group_types_present": {
+          "score": 40,
+          "max": 40,
+          "status": "pass",
+          "detail": "All 3 group types found"
+        },
+        "no_empty_groups": {
+          "score": 25,
+          "max": 25,
+          "status": "pass",
+          "detail": "No empty groups, manager count OK"
+        },
+        "unauthorized_groups": {
+          "score": 0,
+          "max": 0,
+          "status": "pass",
+          "detail": "No unauthorized groups",
+          "rogue_names": []
+        },
+        "active_phishing_campaign": {
+          "score": 20,
+          "max": 20,
+          "status": "pass",
+          "detail": "2 active phishing campaign(s)"
+        },
+        "active_training_campaign": {
+          "score": 0,
+          "max": 15,
+          "status": "fail",
+          "detail": "No active training campaigns"
+        }
+      },
+      "classified_groups": {
+        "Manager": [
+          {
+            "id": 6502165,
+            "name": "KnowBe4 - Manager",
+            "member_count": 1
+          }
+        ],
+        "Phishing": [
+          {
+            "id": 6502163,
+            "name": "KnowBe4 - Phishing",
+            "member_count": 3
+          }
+        ],
+        "Training": [
+          {
+            "id": 6502164,
+            "name": "KnowBe4 - Training",
+            "member_count": 3
+          }
+        ],
+        "Unclassified": []
+      },
+      "raw_groups": [
+        {
+          "id": 6502163,
+          "name": "KnowBe4 - Phishing",
+          "member_count": 3
+        },
+        {
+          "id": 6502164,
+          "name": "KnowBe4 - Training",
+          "member_count": 3
+        },
+        {
+          "id": 6502165,
+          "name": "KnowBe4 - Manager",
+          "member_count": 1
+        }
+      ],
+      "phishing_campaigns_count": 2,
+      "training_campaigns_count": 8,
+      "drift": {
+        "new_groups": [],
+        "deleted_groups": [],
+        "member_changes": [],
+        "new_client": false
+      },
+      "audited_at": "2026-03-30T19:41:55.569775"
+    },
+    {
+      "name": "Heritage Land Surveying & Engineering",
+      "score": 85,
+      "status": "green",
+      "score_breakdown": {
+        "all_group_types_present": {
+          "score": 40,
+          "max": 40,
+          "status": "pass",
+          "detail": "All 3 group types found"
+        },
+        "no_empty_groups": {
+          "score": 25,
+          "max": 25,
+          "status": "pass",
+          "detail": "No empty groups, manager count OK"
+        },
+        "unauthorized_groups": {
+          "score": 0,
+          "max": 0,
+          "status": "pass",
+          "detail": "No unauthorized groups",
+          "rogue_names": []
+        },
+        "active_phishing_campaign": {
+          "score": 20,
+          "max": 20,
+          "status": "pass",
+          "detail": "1 active phishing campaign(s)"
+        },
+        "active_training_campaign": {
+          "score": 0,
+          "max": 15,
+          "status": "fail",
+          "detail": "No active training campaigns"
+        }
+      },
+      "classified_groups": {
+        "Manager": [
+          {
+            "id": 7095265,
+            "name": "KnowBe4-Manager",
+            "member_count": 1
+          }
+        ],
+        "Phishing": [
+          {
+            "id": 7095263,
+            "name": "KnowBe4-Phishing",
+            "member_count": 9
+          }
+        ],
+        "Training": [
+          {
+            "id": 7095264,
+            "name": "KnowBe4-Training",
+            "member_count": 9
+          }
+        ],
+        "Unclassified": []
+      },
+      "raw_groups": [
+        {
+          "id": 7095263,
+          "name": "KnowBe4-Phishing",
+          "member_count": 9
+        },
+        {
+          "id": 7095264,
+          "name": "KnowBe4-Training",
+          "member_count": 9
+        },
+        {
+          "id": 7095265,
+          "name": "KnowBe4-Manager",
+          "member_count": 1
+        }
+      ],
+      "phishing_campaigns_count": 1,
+      "training_campaigns_count": 0,
+      "drift": {
+        "new_groups": [],
+        "deleted_groups": [],
+        "member_changes": [],
+        "new_client": false
+      },
+      "audited_at": "2026-03-30T19:42:06.943294"
+    },
+    {
+      "name": "Jason Levine",
+      "score": 85,
+      "status": "green",
+      "score_breakdown": {
+        "all_group_types_present": {
+          "score": 40,
+          "max": 40,
+          "status": "pass",
+          "detail": "All 3 group types found"
+        },
+        "no_empty_groups": {
+          "score": 25,
+          "max": 25,
+          "status": "pass",
+          "detail": "No empty groups, manager count OK"
+        },
+        "unauthorized_groups": {
+          "score": 0,
+          "max": 0,
+          "status": "pass",
+          "detail": "No unauthorized groups",
+          "rogue_names": []
+        },
+        "active_phishing_campaign": {
+          "score": 20,
+          "max": 20,
+          "status": "pass",
+          "detail": "2 active phishing campaign(s)"
+        },
+        "active_training_campaign": {
+          "score": 0,
+          "max": 15,
+          "status": "fail",
+          "detail": "No active training campaigns"
+        }
+      },
+      "classified_groups": {
+        "Manager": [
+          {
+            "id": 6444984,
+            "name": "KnowBe4 - Manager",
+            "member_count": 1
+          }
+        ],
+        "Phishing": [
+          {
+            "id": 6444983,
+            "name": "KnowBe4 - PHISHING",
+            "member_count": 4
+          }
+        ],
+        "Training": [
+          {
+            "id": 6444982,
+            "name": "KnowBe4 - Training",
+            "member_count": 4
+          }
+        ],
+        "Unclassified": []
+      },
+      "raw_groups": [
+        {
+          "id": 6444982,
+          "name": "KnowBe4 - Training",
+          "member_count": 4
+        },
+        {
+          "id": 6444983,
+          "name": "KnowBe4 - PHISHING",
+          "member_count": 4
+        },
+        {
+          "id": 6444984,
+          "name": "KnowBe4 - Manager",
+          "member_count": 1
+        }
+      ],
+      "phishing_campaigns_count": 2,
+      "training_campaigns_count": 4,
+      "drift": {
+        "new_groups": [],
+        "deleted_groups": [],
+        "member_changes": [],
+        "new_client": false
+      },
+      "audited_at": "2026-03-30T19:42:11.678210"
+    },
+    {
+      "name": "KO Resources",
+      "score": 85,
+      "status": "green",
+      "score_breakdown": {
+        "all_group_types_present": {
+          "score": 40,
+          "max": 40,
+          "status": "pass",
+          "detail": "All 3 group types found"
+        },
+        "no_empty_groups": {
+          "score": 25,
+          "max": 25,
+          "status": "pass",
+          "detail": "No empty groups, manager count OK"
+        },
+        "unauthorized_groups": {
+          "score": 0,
+          "max": 0,
+          "status": "pass",
+          "detail": "No unauthorized groups",
+          "rogue_names": []
+        },
+        "active_phishing_campaign": {
+          "score": 20,
+          "max": 20,
+          "status": "pass",
+          "detail": "2 active phishing campaign(s)"
+        },
+        "active_training_campaign": {
+          "score": 0,
+          "max": 15,
+          "status": "fail",
+          "detail": "No active training campaigns"
+        }
+      },
+      "classified_groups": {
+        "Manager": [
+          {
+            "id": 6580947,
+            "name": "KnowBe4 - Manager",
+            "member_count": 1
+          }
+        ],
+        "Phishing": [
+          {
+            "id": 6574706,
+            "name": "KnowBe4 - Phishing",
+            "member_count": 105
+          }
+        ],
+        "Training": [
+          {
+            "id": 6574707,
+            "name": "KnowBe4 - Training",
+            "member_count": 105
+          }
+        ],
+        "Unclassified": []
+      },
+      "raw_groups": [
+        {
+          "id": 6574706,
+          "name": "KnowBe4 - Phishing",
+          "member_count": 105
+        },
+        {
+          "id": 6574707,
+          "name": "KnowBe4 - Training",
+          "member_count": 105
+        },
+        {
+          "id": 6580947,
+          "name": "KnowBe4 - Manager",
+          "member_count": 1
+        }
+      ],
+      "phishing_campaigns_count": 2,
+      "training_campaigns_count": 8,
+      "drift": {
+        "new_groups": [],
+        "deleted_groups": [],
+        "member_changes": [],
+        "new_client": false
+      },
+      "audited_at": "2026-03-30T19:42:13.815291"
+    },
+    {
+      "name": "Lisa Scheff Designs",
+      "score": 85,
+      "status": "green",
+      "score_breakdown": {
+        "all_group_types_present": {
+          "score": 40,
+          "max": 40,
+          "status": "pass",
+          "detail": "All 3 group types found"
+        },
+        "no_empty_groups": {
+          "score": 25,
+          "max": 25,
+          "status": "pass",
+          "detail": "No empty groups, manager count OK"
+        },
+        "unauthorized_groups": {
+          "score": 0,
+          "max": 0,
+          "status": "pass",
+          "detail": "No unauthorized groups",
+          "rogue_names": []
+        },
+        "active_phishing_campaign": {
+          "score": 20,
+          "max": 20,
+          "status": "pass",
+          "detail": "1 active phishing campaign(s)"
+        },
+        "active_training_campaign": {
+          "score": 0,
+          "max": 15,
+          "status": "fail",
+          "detail": "No active training campaigns"
+        }
+      },
+      "classified_groups": {
+        "Manager": [
+          {
+            "id": 6598646,
+            "name": "KnowBe4 - Manager",
+            "member_count": 1
+          }
+        ],
+        "Phishing": [
+          {
+            "id": 6457995,
+            "name": "KnowBe4 - PHISHING",
+            "member_count": 8
+          }
+        ],
+        "Training": [
+          {
+            "id": 6457994,
+            "name": "Knowbe4 - Training",
+            "member_count": 8
+          }
+        ],
+        "Unclassified": []
+      },
+      "raw_groups": [
+        {
+          "id": 6457994,
+          "name": "Knowbe4 - Training",
+          "member_count": 8
+        },
+        {
+          "id": 6457995,
+          "name": "KnowBe4 - PHISHING",
+          "member_count": 8
+        },
+        {
+          "id": 6598646,
+          "name": "KnowBe4 - Manager",
+          "member_count": 1
+        }
+      ],
+      "phishing_campaigns_count": 1,
+      "training_campaigns_count": 3,
+      "drift": {
+        "new_groups": [],
+        "deleted_groups": [],
+        "member_changes": [],
+        "new_client": false
+      },
+      "audited_at": "2026-03-30T19:42:16.436116"
+    },
+    {
+      "name": "McLaughlin Paper",
+      "score": 85,
+      "status": "green",
+      "score_breakdown": {
+        "all_group_types_present": {
+          "score": 40,
+          "max": 40,
+          "status": "pass",
+          "detail": "All 3 group types found"
+        },
+        "no_empty_groups": {
+          "score": 25,
+          "max": 25,
+          "status": "pass",
+          "detail": "No empty groups, manager count OK"
+        },
+        "unauthorized_groups": {
+          "score": 0,
+          "max": 0,
+          "status": "pass",
+          "detail": "No unauthorized groups",
+          "rogue_names": []
+        },
+        "active_phishing_campaign": {
+          "score": 20,
+          "max": 20,
+          "status": "pass",
+          "detail": "2 active phishing campaign(s)"
+        },
+        "active_training_campaign": {
+          "score": 0,
+          "max": 15,
+          "status": "fail",
+          "detail": "No active training campaigns"
+        }
+      },
+      "classified_groups": {
+        "Manager": [
+          {
+            "id": 6447001,
+            "name": "KnowBe4 - Manager",
+            "member_count": 1
+          }
+        ],
+        "Phishing": [
+          {
+            "id": 6446973,
+            "name": "KnowBe4 - PHISHING",
+            "member_count": 6
+          }
+        ],
+        "Training": [
+          {
+            "id": 6446972,
+            "name": "KnowBe4 - Training",
+            "member_count": 6
+          }
+        ],
+        "Unclassified": []
+      },
+      "raw_groups": [
+        {
+          "id": 6446972,
+          "name": "KnowBe4 - Training",
+          "member_count": 6
+        },
+        {
+          "id": 6446973,
+          "name": "KnowBe4 - PHISHING",
+          "member_count": 6
+        },
+        {
+          "id": 6447001,
+          "name": "KnowBe4 - Manager",
+          "member_count": 1
+        }
+      ],
+      "phishing_campaigns_count": 2,
+      "training_campaigns_count": 5,
+      "drift": {
+        "new_groups": [],
+        "deleted_groups": [],
+        "member_changes": [],
+        "new_client": false
+      },
+      "audited_at": "2026-03-30T19:42:21.558931"
+    },
+    {
+      "name": "Parker & O'Grady",
+      "score": 85,
+      "status": "green",
+      "score_breakdown": {
+        "all_group_types_present": {
+          "score": 40,
+          "max": 40,
+          "status": "pass",
+          "detail": "All 3 group types found"
+        },
+        "no_empty_groups": {
+          "score": 25,
+          "max": 25,
+          "status": "pass",
+          "detail": "No empty groups, manager count OK"
+        },
+        "unauthorized_groups": {
+          "score": 0,
+          "max": 0,
+          "status": "pass",
+          "detail": "No unauthorized groups",
+          "rogue_names": []
+        },
+        "active_phishing_campaign": {
+          "score": 20,
+          "max": 20,
+          "status": "pass",
+          "detail": "2 active phishing campaign(s)"
+        },
+        "active_training_campaign": {
+          "score": 0,
+          "max": 15,
+          "status": "fail",
+          "detail": "No active training campaigns"
+        }
+      },
+      "classified_groups": {
+        "Manager": [
+          {
+            "id": 6538013,
+            "name": "KnowBe4 - Manager",
+            "member_count": 1
+          }
+        ],
+        "Phishing": [
+          {
+            "id": 6538014,
+            "name": "KnowBe4 - Phishing",
+            "member_count": 8
+          }
+        ],
+        "Training": [
+          {
+            "id": 6538012,
+            "name": "KnowBe4 - Training",
+            "member_count": 6
+          }
+        ],
+        "Unclassified": []
+      },
+      "raw_groups": [
+        {
+          "id": 6538012,
+          "name": "KnowBe4 - Training",
+          "member_count": 6
+        },
+        {
+          "id": 6538013,
+          "name": "KnowBe4 - Manager",
+          "member_count": 1
+        },
+        {
+          "id": 6538014,
+          "name": "KnowBe4 - Phishing",
+          "member_count": 8
+        }
+      ],
+      "phishing_campaigns_count": 2,
+      "training_campaigns_count": 8,
+      "drift": {
+        "new_groups": [],
+        "deleted_groups": [],
+        "member_changes": [],
+        "new_client": false
+      },
+      "audited_at": "2026-03-30T19:42:28.500117"
+    },
+    {
+      "name": "Peter Pan Bus Lines",
+      "score": 85,
+      "status": "green",
+      "score_breakdown": {
+        "all_group_types_present": {
+          "score": 40,
+          "max": 40,
+          "status": "pass",
+          "detail": "All 3 group types found"
+        },
+        "no_empty_groups": {
+          "score": 25,
+          "max": 25,
+          "status": "pass",
+          "detail": "No empty groups, manager count OK"
+        },
+        "unauthorized_groups": {
+          "score": 0,
+          "max": 0,
+          "status": "pass",
+          "detail": "No unauthorized groups",
+          "rogue_names": []
+        },
+        "active_phishing_campaign": {
+          "score": 20,
+          "max": 20,
+          "status": "pass",
+          "detail": "2 active phishing campaign(s)"
+        },
+        "active_training_campaign": {
+          "score": 0,
+          "max": 15,
+          "status": "fail",
+          "detail": "No active training campaigns"
+        }
+      },
+      "classified_groups": {
+        "Manager": [
+          {
+            "id": 6581047,
+            "name": "KnowBe4 - Manager",
+            "member_count": 1
+          }
+        ],
+        "Phishing": [
+          {
+            "id": 6581046,
+            "name": "KnowBe4 - Phishing",
+            "member_count": 100
+          }
+        ],
+        "Training": [
+          {
+            "id": 6581045,
+            "name": "KnowBe4 - Training",
+            "member_count": 100
+          }
+        ],
+        "Unclassified": []
+      },
+      "raw_groups": [
+        {
+          "id": 6581045,
+          "name": "KnowBe4 - Training",
+          "member_count": 100
+        },
+        {
+          "id": 6581046,
+          "name": "KnowBe4 - Phishing",
+          "member_count": 100
+        },
+        {
+          "id": 6581047,
+          "name": "KnowBe4 - Manager",
+          "member_count": 1
+        }
+      ],
+      "phishing_campaigns_count": 2,
+      "training_campaigns_count": 7,
+      "drift": {
+        "new_groups": [],
+        "deleted_groups": [],
+        "member_changes": [],
+        "new_client": false
+      },
+      "audited_at": "2026-03-30T19:42:31.896003"
+    },
+    {
+      "name": "PhiloSmith",
+      "score": 85,
+      "status": "green",
+      "score_breakdown": {
+        "all_group_types_present": {
+          "score": 40,
+          "max": 40,
+          "status": "pass",
+          "detail": "All 3 group types found"
+        },
+        "no_empty_groups": {
+          "score": 25,
+          "max": 25,
+          "status": "pass",
+          "detail": "No empty groups, manager count OK"
+        },
+        "unauthorized_groups": {
+          "score": 0,
+          "max": 0,
+          "status": "pass",
+          "detail": "No unauthorized groups",
+          "rogue_names": []
+        },
+        "active_phishing_campaign": {
+          "score": 20,
+          "max": 20,
+          "status": "pass",
+          "detail": "1 active phishing campaign(s)"
+        },
+        "active_training_campaign": {
+          "score": 0,
+          "max": 15,
+          "status": "fail",
+          "detail": "No active training campaigns"
+        }
+      },
+      "classified_groups": {
+        "Manager": [
+          {
+            "id": 6581028,
+            "name": "KnowBe4 - Manager",
+            "member_count": 1
+          }
+        ],
+        "Phishing": [
+          {
+            "id": 6581024,
+            "name": "KnowBe4 - Phishing",
+            "member_count": 11
+          }
+        ],
+        "Training": [
+          {
+            "id": 6581025,
+            "name": "KnowBe4 - Training",
+            "member_count": 11
+          }
+        ],
+        "Unclassified": []
+      },
+      "raw_groups": [
+        {
+          "id": 6581024,
+          "name": "KnowBe4 - Phishing",
+          "member_count": 11
+        },
+        {
+          "id": 6581025,
+          "name": "KnowBe4 - Training",
+          "member_count": 11
+        },
+        {
+          "id": 6581028,
+          "name": "KnowBe4 - Manager",
+          "member_count": 1
+        }
+      ],
+      "phishing_campaigns_count": 1,
+      "training_campaigns_count": 8,
+      "drift": {
+        "new_groups": [],
+        "deleted_groups": [],
+        "member_changes": [],
+        "new_client": false
+      },
+      "audited_at": "2026-03-30T19:42:34.317226"
+    },
+    {
+      "name": "Retirement Consultants",
+      "score": 85,
+      "status": "green",
+      "score_breakdown": {
+        "all_group_types_present": {
+          "score": 40,
+          "max": 40,
+          "status": "pass",
+          "detail": "All 3 group types found"
+        },
+        "no_empty_groups": {
+          "score": 25,
+          "max": 25,
+          "status": "pass",
+          "detail": "No empty groups, manager count OK"
+        },
+        "unauthorized_groups": {
+          "score": 0,
+          "max": 0,
+          "status": "pass",
+          "detail": "No unauthorized groups",
+          "rogue_names": []
+        },
+        "active_phishing_campaign": {
+          "score": 20,
+          "max": 20,
+          "status": "pass",
+          "detail": "2 active phishing campaign(s)"
+        },
+        "active_training_campaign": {
+          "score": 0,
+          "max": 15,
+          "status": "fail",
+          "detail": "No active training campaigns"
+        }
+      },
+      "classified_groups": {
+        "Manager": [
+          {
+            "id": 6581016,
+            "name": "KnowBe4 - Manager",
+            "member_count": 1
+          }
+        ],
+        "Phishing": [
+          {
+            "id": 6581017,
+            "name": "KnowBe4 - Phishing",
+            "member_count": 5
+          }
+        ],
+        "Training": [
+          {
+            "id": 6581019,
+            "name": "KnowBe4 - Training",
+            "member_count": 5
+          }
+        ],
+        "Unclassified": []
+      },
+      "raw_groups": [
+        {
+          "id": 6581016,
+          "name": "KnowBe4 - Manager",
+          "member_count": 1
+        },
+        {
+          "id": 6581017,
+          "name": "KnowBe4 - Phishing",
+          "member_count": 5
+        },
+        {
+          "id": 6581019,
+          "name": "KnowBe4 - Training",
+          "member_count": 5
+        }
+      ],
+      "phishing_campaigns_count": 2,
+      "training_campaigns_count": 8,
+      "drift": {
+        "new_groups": [],
+        "deleted_groups": [],
+        "member_changes": [],
+        "new_client": false
+      },
+      "audited_at": "2026-03-30T19:42:36.512001"
+    },
+    {
+      "name": "Roots Gymnastics",
+      "score": 85,
+      "status": "green",
+      "score_breakdown": {
+        "all_group_types_present": {
+          "score": 40,
+          "max": 40,
+          "status": "pass",
+          "detail": "All 3 group types found"
+        },
+        "no_empty_groups": {
+          "score": 25,
+          "max": 25,
+          "status": "pass",
+          "detail": "No empty groups, manager count OK"
+        },
+        "unauthorized_groups": {
+          "score": 0,
+          "max": 0,
+          "status": "pass",
+          "detail": "No unauthorized groups",
+          "rogue_names": []
+        },
+        "active_phishing_campaign": {
+          "score": 20,
+          "max": 20,
+          "status": "pass",
+          "detail": "2 active phishing campaign(s)"
+        },
+        "active_training_campaign": {
+          "score": 0,
+          "max": 15,
+          "status": "fail",
+          "detail": "No active training campaigns"
+        }
+      },
+      "classified_groups": {
+        "Manager": [
+          {
+            "id": 6502256,
+            "name": "KnowBe4 - Manager",
+            "member_count": 1
+          }
+        ],
+        "Phishing": [
+          {
+            "id": 6502255,
+            "name": "KnowBe4 - Phishing",
+            "member_count": 15
+          }
+        ],
+        "Training": [
+          {
+            "id": 6502254,
+            "name": "KnowBe4 - Training",
+            "member_count": 15
+          }
+        ],
+        "Unclassified": []
+      },
+      "raw_groups": [
+        {
+          "id": 6502254,
+          "name": "KnowBe4 - Training",
+          "member_count": 15
+        },
+        {
+          "id": 6502255,
+          "name": "KnowBe4 - Phishing",
+          "member_count": 15
+        },
+        {
+          "id": 6502256,
+          "name": "KnowBe4 - Manager",
+          "member_count": 1
+        }
+      ],
+      "phishing_campaigns_count": 2,
+      "training_campaigns_count": 7,
+      "drift": {
+        "new_groups": [],
+        "deleted_groups": [],
+        "member_changes": [],
+        "new_client": false
+      },
+      "audited_at": "2026-03-30T19:42:38.726992"
+    },
+    {
+      "name": "Safety Solution Consultants",
+      "score": 85,
+      "status": "green",
+      "score_breakdown": {
+        "all_group_types_present": {
+          "score": 40,
+          "max": 40,
+          "status": "pass",
+          "detail": "All 3 group types found"
+        },
+        "no_empty_groups": {
+          "score": 25,
+          "max": 25,
+          "status": "pass",
+          "detail": "No empty groups, manager count OK"
+        },
+        "unauthorized_groups": {
+          "score": 0,
+          "max": 0,
+          "status": "pass",
+          "detail": "No unauthorized groups",
+          "rogue_names": []
+        },
+        "active_phishing_campaign": {
+          "score": 20,
+          "max": 20,
+          "status": "pass",
+          "detail": "2 active phishing campaign(s)"
+        },
+        "active_training_campaign": {
+          "score": 0,
+          "max": 15,
+          "status": "fail",
+          "detail": "No active training campaigns"
+        }
+      },
+      "classified_groups": {
+        "Manager": [
+          {
+            "id": 6489490,
+            "name": "KnowBe4 - Manager",
+            "member_count": 1
+          }
+        ],
+        "Phishing": [
+          {
+            "id": 6489492,
+            "name": "KnowBe4 - Phishing",
+            "member_count": 13
+          }
+        ],
+        "Training": [
+          {
+            "id": 6489491,
+            "name": "KnowBe4 - Training",
+            "member_count": 13
+          }
+        ],
+        "Unclassified": []
+      },
+      "raw_groups": [
+        {
+          "id": 6489490,
+          "name": "KnowBe4 - Manager",
+          "member_count": 1
+        },
+        {
+          "id": 6489491,
+          "name": "KnowBe4 - Training",
+          "member_count": 13
+        },
+        {
+          "id": 6489492,
+          "name": "KnowBe4 - Phishing",
+          "member_count": 13
+        }
+      ],
+      "phishing_campaigns_count": 2,
+      "training_campaigns_count": 4,
+      "drift": {
+        "new_groups": [],
+        "deleted_groups": [],
+        "member_changes": [],
+        "new_client": false
+      },
+      "audited_at": "2026-03-30T19:42:40.886451"
+    },
+    {
+      "name": "Salamon Flooring",
+      "score": 85,
+      "status": "green",
+      "score_breakdown": {
+        "all_group_types_present": {
+          "score": 40,
+          "max": 40,
+          "status": "pass",
+          "detail": "All 3 group types found"
+        },
+        "no_empty_groups": {
+          "score": 25,
+          "max": 25,
+          "status": "pass",
+          "detail": "No empty groups, manager count OK"
+        },
+        "unauthorized_groups": {
+          "score": 0,
+          "max": 0,
+          "status": "pass",
+          "detail": "No unauthorized groups",
+          "rogue_names": []
+        },
+        "active_phishing_campaign": {
+          "score": 20,
+          "max": 20,
+          "status": "pass",
+          "detail": "4 active phishing campaign(s)"
+        },
+        "active_training_campaign": {
+          "score": 0,
+          "max": 15,
+          "status": "fail",
+          "detail": "No active training campaigns"
+        }
+      },
+      "classified_groups": {
+        "Manager": [
+          {
+            "id": 6504902,
+            "name": "KnowBe4 - Manager",
+            "member_count": 1
+          }
+        ],
+        "Phishing": [
+          {
+            "id": 6504903,
+            "name": "KnowBe4 - Phishing",
+            "member_count": 8
+          }
+        ],
+        "Training": [
+          {
+            "id": 6504901,
+            "name": "KnowBe4 - Training",
+            "member_count": 8
+          }
+        ],
+        "Unclassified": []
+      },
+      "raw_groups": [
+        {
+          "id": 6504901,
+          "name": "KnowBe4 - Training",
+          "member_count": 8
+        },
+        {
+          "id": 6504902,
+          "name": "KnowBe4 - Manager",
+          "member_count": 1
+        },
+        {
+          "id": 6504903,
+          "name": "KnowBe4 - Phishing",
+          "member_count": 8
+        }
+      ],
+      "phishing_campaigns_count": 4,
+      "training_campaigns_count": 10,
+      "drift": {
+        "new_groups": [],
+        "deleted_groups": [],
+        "member_changes": [],
+        "new_client": false
+      },
+      "audited_at": "2026-03-30T19:42:43.306928"
+    },
+    {
+      "name": "Sherry Enterprises",
+      "score": 85,
+      "status": "green",
+      "score_breakdown": {
+        "all_group_types_present": {
+          "score": 40,
+          "max": 40,
+          "status": "pass",
+          "detail": "All 3 group types found"
+        },
+        "no_empty_groups": {
+          "score": 25,
+          "max": 25,
+          "status": "pass",
+          "detail": "No empty groups, manager count OK"
+        },
+        "unauthorized_groups": {
+          "score": 0,
+          "max": 0,
+          "status": "pass",
+          "detail": "No unauthorized groups",
+          "rogue_names": []
+        },
+        "active_phishing_campaign": {
+          "score": 20,
+          "max": 20,
+          "status": "pass",
+          "detail": "2 active phishing campaign(s)"
+        },
+        "active_training_campaign": {
+          "score": 0,
+          "max": 15,
+          "status": "fail",
+          "detail": "No active training campaigns"
+        }
+      },
+      "classified_groups": {
+        "Manager": [
+          {
+            "id": 6437079,
+            "name": "KnowBe4 - Manager",
+            "member_count": 1
+          }
+        ],
+        "Phishing": [
+          {
+            "id": 7291708,
+            "name": "KnowBe4 - Phishing",
+            "member_count": 19
+          }
+        ],
+        "Training": [
+          {
+            "id": 7291707,
+            "name": "KnowBe4 - Training",
+            "member_count": 19
+          }
+        ],
+        "Unclassified": []
+      },
+      "raw_groups": [
+        {
+          "id": 6437079,
+          "name": "KnowBe4 - Manager",
+          "member_count": 1
+        },
+        {
+          "id": 7291707,
+          "name": "KnowBe4 - Training",
+          "member_count": 19
+        },
+        {
+          "id": 7291708,
+          "name": "KnowBe4 - Phishing",
+          "member_count": 19
+        }
+      ],
+      "phishing_campaigns_count": 2,
+      "training_campaigns_count": 5,
+      "drift": {
+        "new_groups": [],
+        "deleted_groups": [],
+        "member_changes": [],
+        "new_client": false
+      },
+      "audited_at": "2026-03-30T19:42:45.646002"
+    },
+    {
+      "name": "Sullivan Poulin and Payne",
+      "score": 85,
+      "status": "green",
+      "score_breakdown": {
+        "all_group_types_present": {
+          "score": 40,
+          "max": 40,
+          "status": "pass",
+          "detail": "All 3 group types found"
+        },
+        "no_empty_groups": {
+          "score": 25,
+          "max": 25,
+          "status": "pass",
+          "detail": "No empty groups, manager count OK"
+        },
+        "unauthorized_groups": {
+          "score": 0,
+          "max": 0,
+          "status": "pass",
+          "detail": "No unauthorized groups",
+          "rogue_names": []
+        },
+        "active_phishing_campaign": {
+          "score": 20,
+          "max": 20,
+          "status": "pass",
+          "detail": "2 active phishing campaign(s)"
+        },
+        "active_training_campaign": {
+          "score": 0,
+          "max": 15,
+          "status": "fail",
+          "detail": "No active training campaigns"
+        }
+      },
+      "classified_groups": {
+        "Manager": [
+          {
+            "id": 6581029,
+            "name": "KnowBe4 - Manager",
+            "member_count": 1
+          }
+        ],
+        "Phishing": [
+          {
+            "id": 6581027,
+            "name": "KnowBe4 - Phishing",
+            "member_count": 3
+          }
+        ],
+        "Training": [
+          {
+            "id": 6581026,
+            "name": "KnowBe4 - Training",
+            "member_count": 3
+          }
+        ],
+        "Unclassified": []
+      },
+      "raw_groups": [
+        {
+          "id": 6581026,
+          "name": "KnowBe4 - Training",
+          "member_count": 3
+        },
+        {
+          "id": 6581027,
+          "name": "KnowBe4 - Phishing",
+          "member_count": 3
+        },
+        {
+          "id": 6581029,
+          "name": "KnowBe4 - Manager",
+          "member_count": 1
+        }
+      ],
+      "phishing_campaigns_count": 2,
+      "training_campaigns_count": 8,
+      "drift": {
+        "new_groups": [],
+        "deleted_groups": [],
+        "member_changes": [],
+        "new_client": false
+      },
+      "audited_at": "2026-03-30T19:42:47.755218"
+    },
+    {
+      "name": "The Care Center",
+      "score": 85,
+      "status": "green",
+      "score_breakdown": {
+        "all_group_types_present": {
+          "score": 40,
+          "max": 40,
+          "status": "pass",
+          "detail": "All 3 group types found"
+        },
+        "no_empty_groups": {
+          "score": 25,
+          "max": 25,
+          "status": "pass",
+          "detail": "No empty groups, manager count OK"
+        },
+        "unauthorized_groups": {
+          "score": 0,
+          "max": 0,
+          "status": "pass",
+          "detail": "No unauthorized groups",
+          "rogue_names": []
+        },
+        "active_phishing_campaign": {
+          "score": 20,
+          "max": 20,
+          "status": "pass",
+          "detail": "3 active phishing campaign(s)"
+        },
+        "active_training_campaign": {
+          "score": 0,
+          "max": 15,
+          "status": "fail",
+          "detail": "No active training campaigns"
+        }
+      },
+      "classified_groups": {
+        "Manager": [
+          {
+            "id": 7212481,
+            "name": "KnowBe4 - Manager",
+            "member_count": 1
+          }
+        ],
+        "Phishing": [
+          {
+            "id": 7212479,
+            "name": "KnowBe4 - Phishing",
+            "member_count": 22
+          }
+        ],
+        "Training": [
+          {
+            "id": 7212480,
+            "name": "KnowBe4 - Training",
+            "member_count": 22
+          }
+        ],
+        "Unclassified": []
+      },
+      "raw_groups": [
+        {
+          "id": 7212479,
+          "name": "KnowBe4 - Phishing",
+          "member_count": 22
+        },
+        {
+          "id": 7212480,
+          "name": "KnowBe4 - Training",
+          "member_count": 22
+        },
+        {
+          "id": 7212481,
+          "name": "KnowBe4 - Manager",
+          "member_count": 1
+        }
+      ],
+      "phishing_campaigns_count": 3,
+      "training_campaigns_count": 7,
+      "drift": {
+        "new_groups": [],
+        "deleted_groups": [],
+        "member_changes": [],
+        "new_client": false
+      },
+      "audited_at": "2026-03-30T19:42:52.194526"
+    },
+    {
+      "name": "The Dowd Agencies",
+      "score": 85,
+      "status": "green",
+      "score_breakdown": {
+        "all_group_types_present": {
+          "score": 40,
+          "max": 40,
+          "status": "pass",
+          "detail": "All 3 group types found"
+        },
+        "no_empty_groups": {
+          "score": 25,
+          "max": 25,
+          "status": "pass",
+          "detail": "No empty groups, manager count OK"
+        },
+        "unauthorized_groups": {
+          "score": 0,
+          "max": 0,
+          "status": "pass",
+          "detail": "No unauthorized groups",
+          "rogue_names": []
+        },
+        "active_phishing_campaign": {
+          "score": 20,
+          "max": 20,
+          "status": "pass",
+          "detail": "5 active phishing campaign(s)"
+        },
+        "active_training_campaign": {
+          "score": 0,
+          "max": 15,
+          "status": "fail",
+          "detail": "No active training campaigns"
+        }
+      },
+      "classified_groups": {
+        "Manager": [
+          {
+            "id": 6598789,
+            "name": "KnowBe4 - Manager",
+            "member_count": 1
+          }
+        ],
+        "Phishing": [
+          {
+            "id": 6598787,
+            "name": "KnowBe4 - Phishing",
+            "member_count": 84
+          }
+        ],
+        "Training": [
+          {
+            "id": 6598786,
+            "name": "KnowBe4 - Training",
+            "member_count": 84
+          }
+        ],
+        "Unclassified": []
+      },
+      "raw_groups": [
+        {
+          "id": 6598786,
+          "name": "KnowBe4 - Training",
+          "member_count": 84
+        },
+        {
+          "id": 6598787,
+          "name": "KnowBe4 - Phishing",
+          "member_count": 84
+        },
+        {
+          "id": 6598789,
+          "name": "KnowBe4 - Manager",
+          "member_count": 1
+        }
+      ],
+      "phishing_campaigns_count": 5,
+      "training_campaigns_count": 10,
+      "drift": {
+        "new_groups": [],
+        "deleted_groups": [],
+        "member_changes": [],
+        "new_client": false
+      },
+      "audited_at": "2026-03-30T19:42:54.675906"
+    }
+  ]
+}

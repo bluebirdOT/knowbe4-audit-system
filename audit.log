@@ -1,0 +1,1680 @@
+2026-03-30 13:41:32,136 [INFO] === KnowBe4 Audit Starting — 2026-03-30 17:41 UTC ===
+2026-03-30 13:41:32,137 [INFO] Loaded 2 client(s) from clients.json
+2026-03-30 13:41:32,138 [INFO] No previous snapshot found — first run, no drift data
+2026-03-30 13:41:32,138 [INFO] Auditing: Adhesive Applications
+2026-03-30 13:41:33,674 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1 "HTTP/1.1 200 OK"
+2026-03-30 13:41:34,468 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 13:41:35,238 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 13:41:35,239 [INFO] Auditing: Smith LLC
+2026-03-30 13:41:35,828 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1 "HTTP/1.1 401 Unauthorized"
+2026-03-30 13:41:35,829 [ERROR] [Smith LLC] 401 Unauthorized — check API key.
+2026-03-30 13:41:36,385 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 401 Unauthorized"
+2026-03-30 13:41:36,386 [ERROR] [Smith LLC] 401 Unauthorized — check API key.
+2026-03-30 13:41:37,013 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 401 Unauthorized"
+2026-03-30 13:41:37,014 [ERROR] [Smith LLC] 401 Unauthorized — check API key.
+2026-03-30 13:41:37,016 [INFO] Snapshot saved: snapshots\snapshot_2026-03-30.json
+2026-03-30 13:41:37,017 [INFO] Dashboard written: reports\dashboard_2026-03-30.html
+2026-03-30 13:41:37,017 [INFO] ==================================================
+2026-03-30 13:41:37,017 [INFO] AUDIT COMPLETE — 2 clients
+2026-03-30 13:41:37,017 [INFO]   Green:  1
+2026-03-30 13:41:37,018 [INFO]   Yellow: 0
+2026-03-30 13:41:37,018 [INFO]   Red:    1
+2026-03-30 13:41:37,018 [INFO]   Errors: 0
+2026-03-30 13:41:37,018 [INFO] Dashboard: C:\Users\WilliamTorres\OneDrive - JBIT Solutions, LLC\Desktop\KnowBe4-Audit\reports\dashboard_2026-03-30.html
+2026-03-30 13:41:37,018 [INFO] ==================================================
+2026-03-30 13:52:52,331 [INFO] === KnowBe4 Audit Starting — 2026-03-30 17:52 UTC ===
+2026-03-30 13:52:52,332 [INFO] Loaded 2 client(s) from clients.json
+2026-03-30 13:52:52,332 [INFO] No previous snapshot found — first run, no drift data
+2026-03-30 13:52:52,333 [INFO] Auditing: Adhesive Applications
+2026-03-30 13:52:54,009 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1 "HTTP/1.1 200 OK"
+2026-03-30 13:52:54,598 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 13:52:55,523 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 13:52:55,524 [INFO] Auditing: Smith LLC
+2026-03-30 13:52:56,013 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1 "HTTP/1.1 401 Unauthorized"
+2026-03-30 13:52:56,014 [ERROR] [Smith LLC] 401 Unauthorized — check API key.
+2026-03-30 13:52:56,515 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 401 Unauthorized"
+2026-03-30 13:52:56,516 [ERROR] [Smith LLC] 401 Unauthorized — check API key.
+2026-03-30 13:52:57,016 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 401 Unauthorized"
+2026-03-30 13:52:57,017 [ERROR] [Smith LLC] 401 Unauthorized — check API key.
+2026-03-30 13:52:57,019 [INFO] Snapshot saved: snapshots\snapshot_2026-03-30.json
+2026-03-30 13:52:57,020 [INFO] Dashboard written: reports\dashboard_2026-03-30.html
+2026-03-30 13:52:57,020 [INFO] ==================================================
+2026-03-30 13:52:57,021 [INFO] AUDIT COMPLETE — 2 clients
+2026-03-30 13:52:57,021 [INFO]   Green:  1
+2026-03-30 13:52:57,021 [INFO]   Yellow: 0
+2026-03-30 13:52:57,021 [INFO]   Red:    1
+2026-03-30 13:52:57,021 [INFO]   Errors: 0
+2026-03-30 13:52:57,022 [INFO] Dashboard: C:\Users\WilliamTorres\OneDrive - JBIT Solutions, LLC\Desktop\KnowBe4-Audit\reports\dashboard_2026-03-30.html
+2026-03-30 13:52:57,022 [INFO] ==================================================
+2026-03-30 13:59:30,669 [INFO] === KnowBe4 Audit Starting — 2026-03-30 17:59 UTC ===
+2026-03-30 13:59:30,670 [INFO] Loaded 4 client(s) from clients.json
+2026-03-30 13:59:30,670 [INFO] No previous snapshot found — first run, no drift data
+2026-03-30 13:59:30,670 [INFO] Auditing: Adhesive Applications
+2026-03-30 13:59:31,506 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1 "HTTP/1.1 200 OK"
+2026-03-30 13:59:32,859 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 13:59:33,779 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 13:59:33,782 [INFO] Auditing: Harber Brothers
+2026-03-30 13:59:34,503 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1 "HTTP/1.1 200 OK"
+2026-03-30 13:59:35,072 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 13:59:35,675 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 13:59:35,676 [INFO] Auditing: Next Gen Roofing
+2026-03-30 13:59:36,691 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1 "HTTP/1.1 200 OK"
+2026-03-30 13:59:37,236 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 13:59:37,998 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 13:59:38,000 [INFO] Auditing: 
+2026-03-30 13:59:38,384 [ERROR] [] Network error: Illegal header value b'Bearer '
+2026-03-30 13:59:38,756 [ERROR] [] Network error: Illegal header value b'Bearer '
+2026-03-30 13:59:39,150 [ERROR] [] Network error: Illegal header value b'Bearer '
+2026-03-30 13:59:39,154 [INFO] Snapshot saved: snapshots\snapshot_2026-03-30.json
+2026-03-30 13:59:39,155 [INFO] Dashboard written: reports\dashboard_2026-03-30.html
+2026-03-30 13:59:39,156 [INFO] ==================================================
+2026-03-30 13:59:39,156 [INFO] AUDIT COMPLETE — 4 clients
+2026-03-30 13:59:39,156 [INFO]   Green:  2
+2026-03-30 13:59:39,157 [INFO]   Yellow: 1
+2026-03-30 13:59:39,157 [INFO]   Red:    1
+2026-03-30 13:59:39,157 [INFO]   Errors: 0
+2026-03-30 13:59:39,158 [INFO] Dashboard: C:\Users\WilliamTorres\OneDrive - JBIT Solutions, LLC\Desktop\KnowBe4-Audit\reports\dashboard_2026-03-30.html
+2026-03-30 13:59:39,158 [INFO] ==================================================
+2026-03-30 14:06:39,571 [INFO] === KnowBe4 Audit Starting — 2026-03-30 18:06 UTC ===
+2026-03-30 14:06:39,572 [INFO] Loaded 3 client(s) from clients.json
+2026-03-30 14:06:39,573 [INFO] No previous snapshot found — first run, no drift data
+2026-03-30 14:06:39,573 [INFO] Auditing: Adhesive Applications
+2026-03-30 14:06:40,530 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1 "HTTP/1.1 200 OK"
+2026-03-30 14:06:41,144 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:06:41,753 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:06:41,754 [INFO] Auditing: Harber Brothers
+2026-03-30 14:06:42,413 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1 "HTTP/1.1 200 OK"
+2026-03-30 14:06:42,940 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:06:44,010 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:06:44,011 [INFO] Auditing: Next Gen Roofing
+2026-03-30 14:06:45,461 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1 "HTTP/1.1 200 OK"
+2026-03-30 14:06:46,148 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:06:46,992 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:06:46,995 [INFO] Snapshot saved: snapshots\snapshot_2026-03-30.json
+2026-03-30 14:06:46,996 [INFO] Dashboard written: reports\dashboard_2026-03-30.html
+2026-03-30 14:06:46,997 [INFO] ==================================================
+2026-03-30 14:06:46,997 [INFO] AUDIT COMPLETE — 3 clients
+2026-03-30 14:06:46,997 [INFO]   Green:  1
+2026-03-30 14:06:46,997 [INFO]   Yellow: 2
+2026-03-30 14:06:46,997 [INFO]   Red:    0
+2026-03-30 14:06:46,997 [INFO]   Errors: 0
+2026-03-30 14:06:46,998 [INFO] Dashboard: C:\Users\WilliamTorres\OneDrive - JBIT Solutions, LLC\Desktop\KnowBe4-Audit\reports\dashboard_2026-03-30.html
+2026-03-30 14:06:46,998 [INFO] ==================================================
+2026-03-30 14:13:00,269 [INFO] === KnowBe4 Audit Starting — 2026-03-30 18:13 UTC ===
+2026-03-30 14:13:00,270 [INFO] Loaded 3 client(s) from clients.json
+2026-03-30 14:13:00,271 [INFO] No previous snapshot found — first run, no drift data
+2026-03-30 14:13:00,272 [INFO] Auditing: Adhesive Applications
+2026-03-30 14:13:01,036 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1 "HTTP/1.1 200 OK"
+2026-03-30 14:13:01,618 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:13:02,370 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:13:02,371 [INFO] Auditing: Harber Brothers
+2026-03-30 14:13:03,173 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1 "HTTP/1.1 200 OK"
+2026-03-30 14:13:03,917 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:13:04,482 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:13:04,483 [INFO] Auditing: Next Gen Roofing
+2026-03-30 14:13:05,287 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1 "HTTP/1.1 200 OK"
+2026-03-30 14:13:05,289 [WARNING] [Next Gen Roofing] Duplicate Phishing groups — keeping 'KnowBe4 - Phishing', flagging rogue: ['PHISHING']
+2026-03-30 14:13:05,290 [WARNING] [Next Gen Roofing] Duplicate Training groups — keeping 'KnowBe4 - Training', flagging rogue: ['Training']
+2026-03-30 14:13:05,810 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:13:06,603 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:13:06,609 [INFO] Snapshot saved: snapshots\snapshot_2026-03-30.json
+2026-03-30 14:13:06,611 [INFO] Dashboard written: reports\dashboard_2026-03-30.html
+2026-03-30 14:13:06,611 [INFO] ==================================================
+2026-03-30 14:13:06,612 [INFO] AUDIT COMPLETE — 3 clients
+2026-03-30 14:13:06,612 [INFO]   Green:  1
+2026-03-30 14:13:06,612 [INFO]   Yellow: 2
+2026-03-30 14:13:06,613 [INFO]   Red:    0
+2026-03-30 14:13:06,614 [INFO]   Errors: 0
+2026-03-30 14:13:06,614 [INFO] Dashboard: C:\Users\WilliamTorres\OneDrive - JBIT Solutions, LLC\Desktop\KnowBe4-Audit\reports\dashboard_2026-03-30.html
+2026-03-30 14:13:06,615 [INFO] ==================================================
+2026-03-30 14:18:20,943 [INFO] === KnowBe4 Audit Starting — 2026-03-30 18:18 UTC ===
+2026-03-30 14:18:20,945 [INFO] Loaded 3 client(s) from clients.json
+2026-03-30 14:18:20,946 [INFO] No previous snapshot found — first run, no drift data
+2026-03-30 14:18:20,946 [INFO] Auditing: Adhesive Applications
+2026-03-30 14:18:22,060 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1 "HTTP/1.1 200 OK"
+2026-03-30 14:18:22,715 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:18:23,397 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:18:23,398 [INFO] Auditing: Harber Brothers
+2026-03-30 14:18:24,574 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1 "HTTP/1.1 200 OK"
+2026-03-30 14:18:25,142 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:18:26,161 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:18:26,162 [INFO] Auditing: Next Gen Roofing
+2026-03-30 14:18:27,107 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1 "HTTP/1.1 200 OK"
+2026-03-30 14:18:27,638 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:18:28,447 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:18:28,449 [ERROR] Unexpected error auditing Next Gen Roofing: name 'ALLOWED_UNCLASSIFIED' is not defined
+Traceback (most recent call last):
+  File "C:\Users\WilliamTorres\OneDrive - JBIT Solutions, LLC\Desktop\KnowBe4-Audit\audit.py", line 1205, in main
+    result = audit_client(client, previous_snapshot)
+  File "C:\Users\WilliamTorres\OneDrive - JBIT Solutions, LLC\Desktop\KnowBe4-Audit\audit.py", line 1164, in audit_client
+    score, breakdown = score_client(classified, phishing_campaigns, training_campaigns)
+                       ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\WilliamTorres\OneDrive - JBIT Solutions, LLC\Desktop\KnowBe4-Audit\audit.py", line 250, in score_client
+    if g.get("name", "").strip().lower() not in ALLOWED_UNCLASSIFIED
+                                                ^^^^^^^^^^^^^^^^^^^^
+NameError: name 'ALLOWED_UNCLASSIFIED' is not defined
+2026-03-30 14:18:28,454 [INFO] Snapshot saved: snapshots\snapshot_2026-03-30.json
+2026-03-30 14:18:28,455 [INFO] Dashboard written: reports\dashboard_2026-03-30.html
+2026-03-30 14:18:28,456 [INFO] ==================================================
+2026-03-30 14:18:28,456 [INFO] AUDIT COMPLETE — 3 clients
+2026-03-30 14:18:28,456 [INFO]   Green:  1
+2026-03-30 14:18:28,456 [INFO]   Yellow: 1
+2026-03-30 14:18:28,456 [INFO]   Red:    1
+2026-03-30 14:18:28,456 [INFO]   Errors: 1
+2026-03-30 14:18:28,456 [INFO] Dashboard: C:\Users\WilliamTorres\OneDrive - JBIT Solutions, LLC\Desktop\KnowBe4-Audit\reports\dashboard_2026-03-30.html
+2026-03-30 14:18:28,456 [INFO] ==================================================
+2026-03-30 14:20:07,720 [INFO] === KnowBe4 Audit Starting — 2026-03-30 18:20 UTC ===
+2026-03-30 14:20:07,721 [INFO] Loaded 3 client(s) from clients.json
+2026-03-30 14:20:07,722 [INFO] No previous snapshot found — first run, no drift data
+2026-03-30 14:20:07,722 [INFO] Auditing: Adhesive Applications
+2026-03-30 14:20:08,872 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1 "HTTP/1.1 200 OK"
+2026-03-30 14:20:09,730 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:20:10,534 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:20:10,536 [INFO] Auditing: Harber Brothers
+2026-03-30 14:20:11,165 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1 "HTTP/1.1 200 OK"
+2026-03-30 14:20:11,822 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:20:12,815 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:20:12,817 [INFO] Auditing: Next Gen Roofing
+2026-03-30 14:20:13,498 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1 "HTTP/1.1 200 OK"
+2026-03-30 14:20:14,181 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:20:15,199 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:20:15,204 [INFO] Snapshot saved: snapshots\snapshot_2026-03-30.json
+2026-03-30 14:20:15,205 [INFO] Dashboard written: reports\dashboard_2026-03-30.html
+2026-03-30 14:20:15,206 [INFO] ==================================================
+2026-03-30 14:20:15,206 [INFO] AUDIT COMPLETE — 3 clients
+2026-03-30 14:20:15,206 [INFO]   Green:  1
+2026-03-30 14:20:15,206 [INFO]   Yellow: 2
+2026-03-30 14:20:15,206 [INFO]   Red:    0
+2026-03-30 14:20:15,206 [INFO]   Errors: 0
+2026-03-30 14:20:15,207 [INFO] Dashboard: C:\Users\WilliamTorres\OneDrive - JBIT Solutions, LLC\Desktop\KnowBe4-Audit\reports\dashboard_2026-03-30.html
+2026-03-30 14:20:15,207 [INFO] ==================================================
+2026-03-30 14:21:59,901 [INFO] === KnowBe4 Audit Starting — 2026-03-30 18:21 UTC ===
+2026-03-30 14:21:59,901 [INFO] Loaded 3 client(s) from clients.json
+2026-03-30 14:21:59,902 [INFO] No previous snapshot found — first run, no drift data
+2026-03-30 14:21:59,902 [INFO] Auditing: Adhesive Applications
+2026-03-30 14:22:00,813 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1 "HTTP/1.1 200 OK"
+2026-03-30 14:22:01,390 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:22:02,185 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:22:02,186 [INFO] Auditing: Harber Brothers
+2026-03-30 14:22:02,782 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1 "HTTP/1.1 200 OK"
+2026-03-30 14:22:03,414 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:22:03,977 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:22:03,979 [INFO] Auditing: Next Gen Roofing
+2026-03-30 14:22:04,551 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1 "HTTP/1.1 200 OK"
+2026-03-30 14:22:05,094 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:22:06,025 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:22:06,031 [INFO] Snapshot saved: snapshots\snapshot_2026-03-30.json
+2026-03-30 14:22:06,033 [INFO] Dashboard written: reports\dashboard_2026-03-30.html
+2026-03-30 14:22:06,034 [INFO] ==================================================
+2026-03-30 14:22:06,034 [INFO] AUDIT COMPLETE — 3 clients
+2026-03-30 14:22:06,034 [INFO]   Green:  1
+2026-03-30 14:22:06,034 [INFO]   Yellow: 2
+2026-03-30 14:22:06,035 [INFO]   Red:    0
+2026-03-30 14:22:06,035 [INFO]   Errors: 0
+2026-03-30 14:22:06,035 [INFO] Dashboard: C:\Users\WilliamTorres\OneDrive - JBIT Solutions, LLC\Desktop\KnowBe4-Audit\reports\dashboard_2026-03-30.html
+2026-03-30 14:22:06,035 [INFO] ==================================================
+2026-03-30 14:49:59,018 [INFO] === KnowBe4 Audit Starting — 2026-03-30 18:49 UTC ===
+2026-03-30 14:49:59,019 [INFO] Loaded 25 client(s) from clients.json
+2026-03-30 14:49:59,020 [INFO] No previous snapshot found — first run, no drift data
+2026-03-30 14:49:59,020 [INFO] Auditing: Adhesive Applications
+2026-03-30 14:50:00,557 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1 "HTTP/1.1 200 OK"
+2026-03-30 14:50:01,245 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:50:02,080 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:50:02,083 [INFO] Auditing: Agnoli Sign
+2026-03-30 14:50:02,980 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1 "HTTP/1.1 200 OK"
+2026-03-30 14:50:03,569 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:50:04,290 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:50:04,292 [INFO] Auditing: Amherst Cinema
+2026-03-30 14:50:05,054 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1 "HTTP/1.1 200 OK"
+2026-03-30 14:50:05,685 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:50:06,628 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:50:06,630 [INFO] Auditing: Barnowl Advisory Group
+2026-03-30 14:50:07,477 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1 "HTTP/1.1 200 OK"
+2026-03-30 14:50:08,032 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:50:08,531 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:50:08,532 [INFO] Auditing: Camfour
+2026-03-30 14:50:09,455 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1 "HTTP/1.1 200 OK"
+2026-03-30 14:50:10,696 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:50:11,377 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:50:11,379 [INFO] Auditing: Carr Property
+2026-03-30 14:50:12,186 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1 "HTTP/1.1 200 OK"
+2026-03-30 14:50:12,743 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:50:13,411 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:50:13,413 [INFO] Auditing: CG Family Foods
+2026-03-30 14:50:14,372 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1 "HTTP/1.1 200 OK"
+2026-03-30 14:50:15,037 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:50:15,848 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:50:15,849 [INFO] Auditing: Chris Soleau and Associates
+2026-03-30 14:50:16,491 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1 "HTTP/1.1 200 OK"
+2026-03-30 14:50:17,121 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:50:18,191 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:50:18,192 [INFO] Auditing: Community Child Guidance Clinic
+2026-03-30 14:50:18,968 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1 "HTTP/1.1 200 OK"
+2026-03-30 14:50:20,047 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:50:20,815 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:50:20,817 [INFO] Auditing: Contractors Home Appliances
+2026-03-30 14:50:21,770 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1 "HTTP/1.1 200 OK"
+2026-03-30 14:50:22,312 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:50:23,227 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:50:23,229 [INFO] Auditing: David J Decker CPA
+2026-03-30 14:50:23,650 [ERROR] [David J Decker CPA] Network error: Illegal header value b'Bearer '
+2026-03-30 14:50:24,033 [ERROR] [David J Decker CPA] Network error: Illegal header value b'Bearer '
+2026-03-30 14:50:24,415 [ERROR] [David J Decker CPA] Network error: Illegal header value b'Bearer '
+2026-03-30 14:50:24,416 [INFO] Auditing: Duval Precision Grinding
+2026-03-30 14:50:24,788 [ERROR] [Duval Precision Grinding] Network error: Illegal header value b'Bearer '
+2026-03-30 14:50:25,161 [ERROR] [Duval Precision Grinding] Network error: Illegal header value b'Bearer '
+2026-03-30 14:50:25,536 [ERROR] [Duval Precision Grinding] Network error: Illegal header value b'Bearer '
+2026-03-30 14:50:25,537 [INFO] Auditing: Dwight Rudd Insurance
+2026-03-30 14:50:25,915 [ERROR] [Dwight Rudd Insurance] Network error: Illegal header value b'Bearer '
+2026-03-30 14:50:26,289 [ERROR] [Dwight Rudd Insurance] Network error: Illegal header value b'Bearer '
+2026-03-30 14:50:26,681 [ERROR] [Dwight Rudd Insurance] Network error: Illegal header value b'Bearer '
+2026-03-30 14:50:26,682 [INFO] Auditing: Employer's Association of the Northeast
+2026-03-30 14:50:27,056 [ERROR] [Employer's Association of the Northeast] Network error: Illegal header value b'Bearer '
+2026-03-30 14:50:27,433 [ERROR] [Employer's Association of the Northeast] Network error: Illegal header value b'Bearer '
+2026-03-30 14:50:27,818 [ERROR] [Employer's Association of the Northeast] Network error: Illegal header value b'Bearer '
+2026-03-30 14:50:27,819 [INFO] Auditing: Expressive Design Group
+2026-03-30 14:50:28,203 [ERROR] [Expressive Design Group] Network error: Illegal header value b'Bearer '
+2026-03-30 14:50:28,631 [ERROR] [Expressive Design Group] Network error: Illegal header value b'Bearer '
+2026-03-30 14:50:29,075 [ERROR] [Expressive Design Group] Network error: Illegal header value b'Bearer '
+2026-03-30 14:50:29,076 [INFO] Auditing: Fallon Dental Arts
+2026-03-30 14:50:29,500 [ERROR] [Fallon Dental Arts] Network error: Illegal header value b'Bearer '
+2026-03-30 14:50:29,901 [ERROR] [Fallon Dental Arts] Network error: Illegal header value b'Bearer '
+2026-03-30 14:50:30,297 [ERROR] [Fallon Dental Arts] Network error: Illegal header value b'Bearer '
+2026-03-30 14:50:30,300 [INFO] Auditing: Fenton River Veterinary
+2026-03-30 14:50:30,698 [ERROR] [Fenton River Veterinary] Network error: Illegal header value b'Bearer '
+2026-03-30 14:50:31,087 [ERROR] [Fenton River Veterinary] Network error: Illegal header value b'Bearer '
+2026-03-30 14:50:31,487 [ERROR] [Fenton River Veterinary] Network error: Illegal header value b'Bearer '
+2026-03-30 14:50:31,488 [INFO] Auditing: Florence Family Dentistry
+2026-03-30 14:50:31,864 [ERROR] [Florence Family Dentistry] Network error: Illegal header value b'Bearer '
+2026-03-30 14:50:32,238 [ERROR] [Florence Family Dentistry] Network error: Illegal header value b'Bearer '
+2026-03-30 14:50:32,607 [ERROR] [Florence Family Dentistry] Network error: Illegal header value b'Bearer '
+2026-03-30 14:50:32,608 [INFO] Auditing: Gauthier Therrien Financial Partners
+2026-03-30 14:50:33,004 [ERROR] [Gauthier Therrien Financial Partners] Network error: Illegal header value b'Bearer '
+2026-03-30 14:50:33,404 [ERROR] [Gauthier Therrien Financial Partners] Network error: Illegal header value b'Bearer '
+2026-03-30 14:50:33,796 [ERROR] [Gauthier Therrien Financial Partners] Network error: Illegal header value b'Bearer '
+2026-03-30 14:50:33,797 [INFO] Auditing: Gillis Insurance Agency
+2026-03-30 14:50:34,180 [ERROR] [Gillis Insurance Agency] Network error: Illegal header value b'Bearer '
+2026-03-30 14:50:34,571 [ERROR] [Gillis Insurance Agency] Network error: Illegal header value b'Bearer '
+2026-03-30 14:50:34,950 [ERROR] [Gillis Insurance Agency] Network error: Illegal header value b'Bearer '
+2026-03-30 14:50:34,951 [INFO] Auditing: Harber Brothers
+2026-03-30 14:50:35,865 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1 "HTTP/1.1 200 OK"
+2026-03-30 14:50:36,999 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:50:37,632 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:50:37,633 [INFO] Auditing: Heritage Land Surveying & Engineering
+2026-03-30 14:50:38,015 [ERROR] [Heritage Land Surveying & Engineering] Network error: Illegal header value b'Bearer '
+2026-03-30 14:50:38,384 [ERROR] [Heritage Land Surveying & Engineering] Network error: Illegal header value b'Bearer '
+2026-03-30 14:50:38,754 [ERROR] [Heritage Land Surveying & Engineering] Network error: Illegal header value b'Bearer '
+2026-03-30 14:50:38,755 [INFO] Auditing: Integrity Veterinary Center
+2026-03-30 14:50:39,130 [ERROR] [Integrity Veterinary Center] Network error: Illegal header value b'Bearer '
+2026-03-30 14:50:39,498 [ERROR] [Integrity Veterinary Center] Network error: Illegal header value b'Bearer '
+2026-03-30 14:50:39,871 [ERROR] [Integrity Veterinary Center] Network error: Illegal header value b'Bearer '
+2026-03-30 14:50:39,872 [INFO] Auditing: 
+2026-03-30 14:50:40,252 [ERROR] [] Network error: Illegal header value b'Bearer '
+2026-03-30 14:50:40,631 [ERROR] [] Network error: Illegal header value b'Bearer '
+2026-03-30 14:50:41,020 [ERROR] [] Network error: Illegal header value b'Bearer '
+2026-03-30 14:50:41,020 [INFO] Auditing: Next Gen Roofing
+2026-03-30 14:50:41,700 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1 "HTTP/1.1 200 OK"
+2026-03-30 14:50:42,249 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:50:42,930 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:50:42,940 [INFO] Snapshot saved: snapshots\snapshot_2026-03-30.json
+2026-03-30 14:50:42,942 [INFO] Dashboard written: reports\dashboard_2026-03-30.html
+2026-03-30 14:50:42,943 [INFO] ==================================================
+2026-03-30 14:50:42,943 [INFO] AUDIT COMPLETE — 25 clients
+2026-03-30 14:50:42,943 [INFO]   Green:  2
+2026-03-30 14:50:42,943 [INFO]   Yellow: 8
+2026-03-30 14:50:42,943 [INFO]   Red:    15
+2026-03-30 14:50:42,943 [INFO]   Errors: 0
+2026-03-30 14:50:42,943 [INFO] Dashboard: C:\Users\WilliamTorres\OneDrive - JBIT Solutions, LLC\Desktop\KnowBe4-Audit\reports\dashboard_2026-03-30.html
+2026-03-30 14:50:42,944 [INFO] ==================================================
+2026-03-30 14:56:38,790 [INFO] === KnowBe4 Audit Starting — 2026-03-30 18:56 UTC ===
+2026-03-30 14:56:38,791 [INFO] Loaded 25 client(s) from clients.json
+2026-03-30 14:56:38,791 [INFO] No previous snapshot found — first run, no drift data
+2026-03-30 14:56:38,791 [INFO] Auditing: Adhesive Applications
+2026-03-30 14:56:39,587 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 14:56:40,161 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:56:40,818 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:56:40,821 [INFO] Auditing: Agnoli Sign
+2026-03-30 14:56:41,602 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 14:56:42,201 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:56:42,981 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:56:42,982 [INFO] Auditing: Amherst Cinema
+2026-03-30 14:56:43,692 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 14:56:44,357 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:56:45,578 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:56:45,581 [INFO] Auditing: Barnowl Advisory Group
+2026-03-30 14:56:46,558 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 14:56:47,413 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:56:48,052 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:56:48,054 [INFO] Auditing: Camfour
+2026-03-30 14:56:48,943 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 14:56:49,462 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:56:51,523 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:56:51,524 [INFO] Auditing: Carr Property
+2026-03-30 14:56:52,282 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 14:56:52,862 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:56:53,622 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:56:53,624 [INFO] Auditing: CG Family Foods
+2026-03-30 14:56:54,458 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 14:56:55,658 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:56:56,432 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:56:56,434 [INFO] Auditing: Chris Soleau and Associates
+2026-03-30 14:56:57,201 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 14:56:57,721 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:56:58,263 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:56:58,265 [INFO] Auditing: Community Child Guidance Clinic
+2026-03-30 14:56:59,038 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 14:56:59,594 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:57:00,282 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:57:00,285 [INFO] Auditing: Contractors Home Appliances
+2026-03-30 14:57:01,280 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 14:57:01,832 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:57:02,491 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:57:02,491 [INFO] Auditing: David J Decker CPA
+2026-03-30 14:57:02,888 [ERROR] [David J Decker CPA] Network error: Illegal header value b'Bearer '
+2026-03-30 14:57:03,259 [ERROR] [David J Decker CPA] Network error: Illegal header value b'Bearer '
+2026-03-30 14:57:03,649 [ERROR] [David J Decker CPA] Network error: Illegal header value b'Bearer '
+2026-03-30 14:57:03,649 [INFO] Auditing: Duval Precision Grinding
+2026-03-30 14:57:04,017 [ERROR] [Duval Precision Grinding] Network error: Illegal header value b'Bearer '
+2026-03-30 14:57:04,383 [ERROR] [Duval Precision Grinding] Network error: Illegal header value b'Bearer '
+2026-03-30 14:57:04,749 [ERROR] [Duval Precision Grinding] Network error: Illegal header value b'Bearer '
+2026-03-30 14:57:04,750 [INFO] Auditing: Dwight Rudd Insurance
+2026-03-30 14:57:05,137 [ERROR] [Dwight Rudd Insurance] Network error: Illegal header value b'Bearer '
+2026-03-30 14:57:05,539 [ERROR] [Dwight Rudd Insurance] Network error: Illegal header value b'Bearer '
+2026-03-30 14:57:05,903 [ERROR] [Dwight Rudd Insurance] Network error: Illegal header value b'Bearer '
+2026-03-30 14:57:05,904 [INFO] Auditing: Employer's Association of the Northeast
+2026-03-30 14:57:06,292 [ERROR] [Employer's Association of the Northeast] Network error: Illegal header value b'Bearer '
+2026-03-30 14:57:06,681 [ERROR] [Employer's Association of the Northeast] Network error: Illegal header value b'Bearer '
+2026-03-30 14:57:07,049 [ERROR] [Employer's Association of the Northeast] Network error: Illegal header value b'Bearer '
+2026-03-30 14:57:07,050 [INFO] Auditing: Expressive Design Group
+2026-03-30 14:57:07,420 [ERROR] [Expressive Design Group] Network error: Illegal header value b'Bearer '
+2026-03-30 14:57:07,788 [ERROR] [Expressive Design Group] Network error: Illegal header value b'Bearer '
+2026-03-30 14:57:08,172 [ERROR] [Expressive Design Group] Network error: Illegal header value b'Bearer '
+2026-03-30 14:57:08,172 [INFO] Auditing: Fallon Dental Arts
+2026-03-30 14:57:08,542 [ERROR] [Fallon Dental Arts] Network error: Illegal header value b'Bearer '
+2026-03-30 14:57:08,914 [ERROR] [Fallon Dental Arts] Network error: Illegal header value b'Bearer '
+2026-03-30 14:57:09,329 [ERROR] [Fallon Dental Arts] Network error: Illegal header value b'Bearer '
+2026-03-30 14:57:09,330 [INFO] Auditing: Fenton River Veterinary
+2026-03-30 14:57:09,707 [ERROR] [Fenton River Veterinary] Network error: Illegal header value b'Bearer '
+2026-03-30 14:57:10,075 [ERROR] [Fenton River Veterinary] Network error: Illegal header value b'Bearer '
+2026-03-30 14:57:10,469 [ERROR] [Fenton River Veterinary] Network error: Illegal header value b'Bearer '
+2026-03-30 14:57:10,470 [INFO] Auditing: Florence Family Dentistry
+2026-03-30 14:57:10,838 [ERROR] [Florence Family Dentistry] Network error: Illegal header value b'Bearer '
+2026-03-30 14:57:11,214 [ERROR] [Florence Family Dentistry] Network error: Illegal header value b'Bearer '
+2026-03-30 14:57:11,584 [ERROR] [Florence Family Dentistry] Network error: Illegal header value b'Bearer '
+2026-03-30 14:57:11,585 [INFO] Auditing: Gauthier Therrien Financial Partners
+2026-03-30 14:57:11,950 [ERROR] [Gauthier Therrien Financial Partners] Network error: Illegal header value b'Bearer '
+2026-03-30 14:57:12,321 [ERROR] [Gauthier Therrien Financial Partners] Network error: Illegal header value b'Bearer '
+2026-03-30 14:57:12,697 [ERROR] [Gauthier Therrien Financial Partners] Network error: Illegal header value b'Bearer '
+2026-03-30 14:57:12,698 [INFO] Auditing: Gillis Insurance Agency
+2026-03-30 14:57:13,080 [ERROR] [Gillis Insurance Agency] Network error: Illegal header value b'Bearer '
+2026-03-30 14:57:13,464 [ERROR] [Gillis Insurance Agency] Network error: Illegal header value b'Bearer '
+2026-03-30 14:57:13,834 [ERROR] [Gillis Insurance Agency] Network error: Illegal header value b'Bearer '
+2026-03-30 14:57:13,835 [INFO] Auditing: Harber Brothers
+2026-03-30 14:57:14,992 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 14:57:15,558 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:57:16,368 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:57:16,369 [INFO] Auditing: Heritage Land Surveying & Engineering
+2026-03-30 14:57:16,741 [ERROR] [Heritage Land Surveying & Engineering] Network error: Illegal header value b'Bearer '
+2026-03-30 14:57:17,112 [ERROR] [Heritage Land Surveying & Engineering] Network error: Illegal header value b'Bearer '
+2026-03-30 14:57:17,494 [ERROR] [Heritage Land Surveying & Engineering] Network error: Illegal header value b'Bearer '
+2026-03-30 14:57:17,495 [INFO] Auditing: Integrity Veterinary Center
+2026-03-30 14:57:17,861 [ERROR] [Integrity Veterinary Center] Network error: Illegal header value b'Bearer '
+2026-03-30 14:57:18,248 [ERROR] [Integrity Veterinary Center] Network error: Illegal header value b'Bearer '
+2026-03-30 14:57:18,627 [ERROR] [Integrity Veterinary Center] Network error: Illegal header value b'Bearer '
+2026-03-30 14:57:18,628 [INFO] Auditing: 
+2026-03-30 14:57:19,053 [ERROR] [] Network error: Illegal header value b'Bearer '
+2026-03-30 14:57:19,475 [ERROR] [] Network error: Illegal header value b'Bearer '
+2026-03-30 14:57:19,850 [ERROR] [] Network error: Illegal header value b'Bearer '
+2026-03-30 14:57:19,851 [INFO] Auditing: Next Gen Roofing
+2026-03-30 14:57:20,607 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 14:57:21,112 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:57:21,914 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 14:57:21,923 [INFO] Snapshot saved: snapshots\snapshot_2026-03-30.json
+2026-03-30 14:57:21,925 [INFO] Dashboard written: reports\dashboard_2026-03-30.html
+2026-03-30 14:57:21,925 [INFO] ==================================================
+2026-03-30 14:57:21,926 [INFO] AUDIT COMPLETE — 25 clients
+2026-03-30 14:57:21,926 [INFO]   Green:  6
+2026-03-30 14:57:21,926 [INFO]   Yellow: 5
+2026-03-30 14:57:21,926 [INFO]   Red:    14
+2026-03-30 14:57:21,926 [INFO]   Errors: 0
+2026-03-30 14:57:21,927 [INFO] Dashboard: C:\Users\WilliamTorres\OneDrive - JBIT Solutions, LLC\Desktop\KnowBe4-Audit\reports\dashboard_2026-03-30.html
+2026-03-30 14:57:21,927 [INFO] ==================================================
+2026-03-30 15:11:06,156 [INFO] === KnowBe4 Audit Starting — 2026-03-30 19:11 UTC ===
+2026-03-30 15:11:06,157 [INFO] Loaded 25 client(s) from clients.json
+2026-03-30 15:11:06,158 [INFO] No previous snapshot found — first run, no drift data
+2026-03-30 15:11:06,158 [INFO] Auditing: Adhesive Applications
+2026-03-30 15:11:07,453 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:11:08,145 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:11:08,955 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:11:08,957 [INFO] Auditing: Agnoli Sign
+2026-03-30 15:11:09,636 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:11:10,502 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:11:11,276 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:11:11,277 [INFO] Auditing: Amherst Cinema
+2026-03-30 15:11:12,164 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:11:12,812 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:11:13,699 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:11:13,701 [INFO] Auditing: Barnowl Advisory Group
+2026-03-30 15:11:14,684 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:11:15,596 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:11:16,914 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:11:16,916 [INFO] Auditing: Camfour
+2026-03-30 15:11:18,040 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:11:18,667 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:11:19,644 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:11:19,647 [INFO] Auditing: Carr Property
+2026-03-30 15:11:20,689 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:11:21,221 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:11:22,710 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:11:22,711 [INFO] Auditing: CG Family Foods
+2026-03-30 15:11:23,643 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:11:24,596 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:11:25,526 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:11:25,528 [INFO] Auditing: Chris Soleau and Associates
+2026-03-30 15:11:26,197 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:11:26,889 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:11:27,414 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:11:27,415 [INFO] Auditing: Community Child Guidance Clinic
+2026-03-30 15:11:28,151 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:11:29,119 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:11:29,843 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:11:29,844 [INFO] Auditing: Contractors Home Appliances
+2026-03-30 15:11:30,524 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:11:31,200 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:11:31,983 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:11:31,985 [INFO] Auditing: David J Decker CPA
+2026-03-30 15:11:33,274 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:11:33,983 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:11:34,725 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:11:34,727 [INFO] Auditing: Duval Precision Grinding
+2026-03-30 15:11:35,386 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:11:35,904 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:11:36,568 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:11:36,569 [INFO] Auditing: Dwight Rudd Insurance
+2026-03-30 15:11:37,460 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:11:38,093 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:11:39,056 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:11:39,058 [INFO] Auditing: Employer's Association of the Northeast
+2026-03-30 15:11:39,862 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:11:40,507 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:11:41,249 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:11:41,250 [INFO] Auditing: Expressive Design Group
+2026-03-30 15:11:42,383 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:11:43,742 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:11:44,552 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:11:44,553 [INFO] Auditing: Fallon Dental Arts
+2026-03-30 15:11:45,237 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:11:45,842 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:11:46,685 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:11:46,686 [INFO] Auditing: Fenton River Veterinary
+2026-03-30 15:11:47,475 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:11:48,056 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:11:49,114 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:11:49,115 [INFO] Auditing: Florence Family Dentistry
+2026-03-30 15:11:49,882 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:11:50,790 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:11:51,637 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:11:51,637 [INFO] Auditing: Gauthier Therrien Financial Partners
+2026-03-30 15:11:52,756 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:11:53,310 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:11:53,929 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:11:53,931 [INFO] Auditing: Gillis Insurance Agency
+2026-03-30 15:11:54,727 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:11:55,455 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:11:56,216 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:11:56,218 [INFO] Auditing: Harber Brothers
+2026-03-30 15:11:57,004 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:11:57,751 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:11:58,415 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:11:58,417 [INFO] Auditing: Heritage Land Surveying & Engineering
+2026-03-30 15:11:59,103 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:12:00,285 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:12:01,075 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:12:01,076 [INFO] Auditing: Integrity Veterinary Center
+2026-03-30 15:12:02,452 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:12:03,211 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:12:03,805 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:12:03,807 [INFO] Auditing: Jason Levine
+2026-03-30 15:12:04,820 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:12:05,604 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:12:07,008 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:12:07,010 [INFO] Auditing: Next Gen Roofing
+2026-03-30 15:12:07,986 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:12:08,620 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:12:09,586 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:12:09,598 [INFO] Snapshot saved: snapshots\snapshot_2026-03-30.json
+2026-03-30 15:12:09,600 [INFO] Dashboard written: reports\dashboard_2026-03-30.html
+2026-03-30 15:12:09,600 [INFO] ==================================================
+2026-03-30 15:12:09,601 [INFO] AUDIT COMPLETE — 25 clients
+2026-03-30 15:12:09,601 [INFO]   Green:  14
+2026-03-30 15:12:09,601 [INFO]   Yellow: 9
+2026-03-30 15:12:09,601 [INFO]   Red:    2
+2026-03-30 15:12:09,601 [INFO]   Errors: 0
+2026-03-30 15:12:09,601 [INFO] Dashboard: C:\Users\WilliamTorres\OneDrive - JBIT Solutions, LLC\Desktop\KnowBe4-Audit\reports\dashboard_2026-03-30.html
+2026-03-30 15:12:09,602 [INFO] ==================================================
+2026-03-30 15:41:01,109 [INFO] === KnowBe4 Audit Starting — 2026-03-30 19:41 UTC ===
+2026-03-30 15:41:01,110 [INFO] Loaded 43 client(s) from clients.json
+2026-03-30 15:41:01,111 [INFO] No previous snapshot found — first run, no drift data
+2026-03-30 15:41:01,111 [INFO] Auditing: Adhesive Applications
+2026-03-30 15:41:02,217 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:41:03,194 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:41:04,016 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:41:04,017 [INFO] Auditing: Agnoli Sign
+2026-03-30 15:41:06,288 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:41:07,318 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:41:08,504 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:41:08,505 [INFO] Auditing: Amherst Cinema
+2026-03-30 15:41:10,188 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:41:10,862 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:41:11,720 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:41:11,721 [INFO] Auditing: Barnowl Advisory Group
+2026-03-30 15:41:12,744 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:41:13,545 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:41:14,504 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:41:14,505 [INFO] Auditing: Camfour
+2026-03-30 15:41:15,682 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:41:16,918 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:41:17,969 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:41:17,971 [INFO] Auditing: Carr Property
+2026-03-30 15:41:19,225 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:41:20,258 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:41:21,291 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:41:21,294 [INFO] Auditing: CG Family Foods
+2026-03-30 15:41:22,396 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:41:23,447 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:41:24,324 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:41:24,326 [INFO] Auditing: Chris Soleau and Associates
+2026-03-30 15:41:25,309 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:41:26,025 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:41:26,690 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:41:26,691 [INFO] Auditing: Community Child Guidance Clinic
+2026-03-30 15:41:27,495 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:41:28,206 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:41:29,442 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:41:29,444 [INFO] Auditing: Contractors Home Appliances
+2026-03-30 15:41:30,307 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:41:31,041 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:41:32,435 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:41:32,437 [INFO] Auditing: David J Decker CPA
+2026-03-30 15:41:33,591 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:41:34,277 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:41:35,212 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:41:35,214 [INFO] Auditing: Duval Precision Grinding
+2026-03-30 15:41:36,116 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:41:37,177 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:41:38,298 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:41:38,300 [INFO] Auditing: Dwight Rudd Insurance
+2026-03-30 15:41:39,116 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:41:39,851 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:41:40,766 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:41:40,767 [INFO] Auditing: Employer's Association of the Northeast
+2026-03-30 15:41:41,936 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:41:42,899 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:41:43,871 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:41:43,873 [INFO] Auditing: Expressive Design Group
+2026-03-30 15:41:44,737 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:41:45,642 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:41:46,794 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:41:46,795 [INFO] Auditing: Fallon Dental Arts
+2026-03-30 15:41:47,816 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:41:48,490 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:41:49,919 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:41:49,922 [INFO] Auditing: Fenton River Veterinary
+2026-03-30 15:41:50,704 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:41:51,876 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:41:53,004 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:41:53,005 [INFO] Auditing: Florence Family Dentistry
+2026-03-30 15:41:53,800 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:41:54,587 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:41:55,568 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:41:55,569 [INFO] Auditing: Gauthier Therrien Financial Partners
+2026-03-30 15:41:56,541 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:41:57,273 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:41:58,234 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:41:58,236 [INFO] Auditing: Gillis Insurance Agency
+2026-03-30 15:41:59,601 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:42:00,377 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:42:01,624 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:42:01,626 [INFO] Auditing: Harber Brothers
+2026-03-30 15:42:02,588 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:42:03,297 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:42:04,080 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:42:04,082 [INFO] Auditing: Heritage Land Surveying & Engineering
+2026-03-30 15:42:04,987 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:42:06,270 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:42:06,941 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:42:06,943 [INFO] Auditing: Integrity Veterinary Center
+2026-03-30 15:42:07,756 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:42:08,434 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:42:09,349 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:42:09,351 [INFO] Auditing: Jason Levine
+2026-03-30 15:42:10,224 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:42:10,943 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:42:11,676 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:42:11,678 [INFO] Auditing: KO Resources
+2026-03-30 15:42:12,331 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:42:12,995 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:42:13,812 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:42:13,815 [INFO] Auditing: Lisa Scheff Designs
+2026-03-30 15:42:15,194 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:42:15,806 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:42:16,434 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:42:16,436 [INFO] Auditing: Manufacturing Technology Group
+2026-03-30 15:42:17,446 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:42:18,167 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:42:18,669 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:42:18,671 [INFO] Auditing: McLaughlin Paper
+2026-03-30 15:42:19,886 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:42:20,861 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:42:21,557 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:42:21,559 [INFO] Auditing: Next Gen Roofing
+2026-03-30 15:42:22,781 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:42:23,382 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:42:24,255 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:42:24,256 [INFO] Auditing: October Company
+2026-03-30 15:42:25,032 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:42:25,585 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:42:26,587 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:42:26,589 [INFO] Auditing: Parker & O'Grady
+2026-03-30 15:42:27,242 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:42:27,836 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:42:28,499 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:42:28,500 [INFO] Auditing: Peter Pan Bus Lines
+2026-03-30 15:42:29,308 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:42:30,139 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:42:31,894 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:42:31,896 [INFO] Auditing: PhiloSmith
+2026-03-30 15:42:32,613 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:42:33,303 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:42:34,314 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:42:34,317 [INFO] Auditing: Retirement Consultants
+2026-03-30 15:42:34,974 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:42:35,747 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:42:36,510 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:42:36,512 [INFO] Auditing: Roots Gymnastics
+2026-03-30 15:42:37,439 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:42:37,997 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:42:38,725 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:42:38,727 [INFO] Auditing: Safety Solution Consultants
+2026-03-30 15:42:39,542 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:42:40,234 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:42:40,885 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:42:40,886 [INFO] Auditing: Salamon Flooring
+2026-03-30 15:42:41,606 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:42:42,454 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:42:43,305 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:42:43,306 [INFO] Auditing: Sherry Enterprises
+2026-03-30 15:42:44,219 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:42:44,857 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:42:45,643 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:42:45,646 [INFO] Auditing: Sullivan Poulin and Payne
+2026-03-30 15:42:46,365 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:42:46,991 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:42:47,753 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:42:47,755 [INFO] Auditing: Sypek Law and Insurance
+2026-03-30 15:42:48,530 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:42:49,150 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:42:50,141 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:42:50,144 [INFO] Auditing: The Care Center
+2026-03-30 15:42:50,760 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:42:51,474 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:42:52,192 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:42:52,194 [INFO] Auditing: The Dowd Agencies
+2026-03-30 15:42:53,065 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:42:53,812 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:42:54,674 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:42:54,675 [INFO] Auditing: The Governer's Prevention Partnership
+2026-03-30 15:42:55,415 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-30 15:42:55,992 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:42:56,680 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-30 15:42:56,691 [INFO] Snapshot saved: snapshots\snapshot_2026-03-30.json
+2026-03-30 15:42:56,693 [INFO] Dashboard written: reports\dashboard_2026-03-30.html
+2026-03-30 15:42:56,694 [INFO] ==================================================
+2026-03-30 15:42:56,694 [INFO] AUDIT COMPLETE — 43 clients
+2026-03-30 15:42:56,694 [INFO]   Green:  28
+2026-03-30 15:42:56,694 [INFO]   Yellow: 12
+2026-03-30 15:42:56,695 [INFO]   Red:    3
+2026-03-30 15:42:56,695 [INFO]   Errors: 0
+2026-03-30 15:42:56,695 [INFO] Dashboard: C:\Users\WilliamTorres\OneDrive - JBIT Solutions, LLC\Desktop\KnowBe4-Audit\reports\dashboard_2026-03-30.html
+2026-03-30 15:42:56,695 [INFO] ==================================================
+2026-03-31 08:10:08,312 [INFO] === KnowBe4 Audit Starting — 2026-03-31 12:10 UTC ===
+2026-03-31 08:10:08,313 [INFO] Loaded 43 client(s) from clients.json
+2026-03-31 08:10:08,316 [INFO] Loaded previous snapshot for drift comparison
+2026-03-31 08:10:08,316 [INFO] Auditing: Adhesive Applications
+2026-03-31 08:10:09,244 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:10:10,280 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:10:11,276 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:10:11,277 [INFO] Auditing: Agnoli Sign
+2026-03-31 08:10:12,287 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:10:13,407 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:10:14,754 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:10:14,755 [INFO] Auditing: Amherst Cinema
+2026-03-31 08:10:15,607 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:10:16,410 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:10:17,579 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:10:17,580 [INFO] Auditing: Barnowl Advisory Group
+2026-03-31 08:10:18,462 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:10:19,615 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:10:20,181 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:10:20,182 [INFO] Auditing: Camfour
+2026-03-31 08:10:22,645 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:10:23,315 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:10:24,133 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:10:24,135 [INFO] Auditing: Carr Property
+2026-03-31 08:10:24,932 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:10:25,696 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:10:27,346 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:10:27,347 [INFO] Auditing: CG Family Foods
+2026-03-31 08:10:28,902 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:10:29,601 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:10:30,906 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:10:30,907 [INFO] Auditing: Chris Soleau and Associates
+2026-03-31 08:10:31,794 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:10:34,634 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:10:35,561 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:10:35,562 [INFO] Auditing: Community Child Guidance Clinic
+2026-03-31 08:10:36,596 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:10:37,468 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:10:38,203 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:10:38,205 [INFO] Auditing: Contractors Home Appliances
+2026-03-31 08:10:38,900 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:10:40,422 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:10:41,189 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:10:41,190 [INFO] Auditing: David J Decker CPA
+2026-03-31 08:10:42,128 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:10:43,166 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:10:45,262 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:10:45,264 [INFO] Auditing: Duval Precision Grinding
+2026-03-31 08:10:45,900 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:10:46,848 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:10:47,425 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:10:47,426 [INFO] Auditing: Dwight Rudd Insurance
+2026-03-31 08:10:48,645 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:10:49,319 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:10:50,130 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:10:50,130 [INFO] Auditing: Employer's Association of the Northeast
+2026-03-31 08:10:50,926 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:10:51,842 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:10:53,245 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:10:53,247 [INFO] Auditing: Expressive Design Group
+2026-03-31 08:10:54,071 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:10:55,951 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:10:57,290 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:10:57,291 [INFO] Auditing: Fallon Dental Arts
+2026-03-31 08:10:59,130 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:10:59,987 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:11:01,433 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:11:01,434 [INFO] Auditing: Fenton River Veterinary
+2026-03-31 08:11:02,576 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:11:03,415 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:11:04,583 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:11:04,584 [INFO] Auditing: Florence Family Dentistry
+2026-03-31 08:11:05,481 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:11:06,170 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:11:07,080 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:11:07,081 [INFO] Auditing: Gauthier Therrien Financial Partners
+2026-03-31 08:11:08,004 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:11:08,832 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:11:09,513 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:11:09,514 [INFO] Auditing: Gillis Insurance Agency
+2026-03-31 08:11:10,640 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:11:11,224 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:11:13,468 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:11:13,469 [INFO] Auditing: Harber Brothers
+2026-03-31 08:11:14,935 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:11:16,447 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:11:17,117 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:11:17,119 [INFO] Auditing: Heritage Land Surveying & Engineering
+2026-03-31 08:11:18,156 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:11:18,923 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:11:19,826 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:11:19,827 [INFO] Auditing: Integrity Veterinary Center
+2026-03-31 08:11:20,714 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:11:21,653 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:11:22,590 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:11:22,590 [INFO] Auditing: Jason Levine
+2026-03-31 08:11:23,461 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:11:23,984 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:11:25,110 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:11:25,111 [INFO] Auditing: KO Resources
+2026-03-31 08:11:26,007 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:11:26,622 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:11:27,407 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:11:27,408 [INFO] Auditing: Lisa Scheff Designs
+2026-03-31 08:11:28,267 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:11:29,057 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:11:30,519 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:11:30,521 [INFO] Auditing: Manufacturing Technology Group
+2026-03-31 08:11:31,919 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:11:32,689 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:11:33,182 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:11:33,183 [INFO] Auditing: McLaughlin Paper
+2026-03-31 08:11:34,232 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:11:34,853 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:11:35,883 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:11:35,884 [INFO] Auditing: Next Gen Roofing
+2026-03-31 08:11:36,571 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:11:37,240 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:11:38,029 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:11:38,031 [INFO] Auditing: October Company
+2026-03-31 08:11:39,132 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:11:39,910 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:11:40,914 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:11:40,915 [INFO] Auditing: Parker & O'Grady
+2026-03-31 08:11:41,822 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:11:42,594 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:11:44,245 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:11:44,246 [INFO] Auditing: Peter Pan Bus Lines
+2026-03-31 08:11:45,113 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:11:45,883 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:11:46,582 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:11:46,583 [INFO] Auditing: PhiloSmith
+2026-03-31 08:11:47,300 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:11:48,107 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:11:51,438 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:11:51,440 [INFO] Auditing: Retirement Consultants
+2026-03-31 08:11:52,456 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:11:53,356 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:11:54,929 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:11:54,930 [INFO] Auditing: Roots Gymnastics
+2026-03-31 08:11:55,629 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:11:56,331 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:11:57,139 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:11:57,140 [INFO] Auditing: Safety Solution Consultants
+2026-03-31 08:11:57,893 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:11:58,445 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:11:59,368 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:11:59,369 [INFO] Auditing: Salamon Flooring
+2026-03-31 08:12:00,919 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:12:01,995 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:12:02,877 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:12:02,878 [INFO] Auditing: Sherry Enterprises
+2026-03-31 08:12:03,806 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:12:04,451 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:12:05,372 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:12:05,373 [INFO] Auditing: Sullivan Poulin and Payne
+2026-03-31 08:12:06,299 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:12:07,022 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:12:07,960 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:12:07,962 [INFO] Auditing: Sypek Law and Insurance
+2026-03-31 08:12:08,668 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:12:09,255 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:12:10,200 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:12:10,200 [INFO] Auditing: The Care Center
+2026-03-31 08:12:11,271 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:12:11,910 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:12:13,100 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:12:13,101 [INFO] Auditing: The Dowd Agencies
+2026-03-31 08:12:14,117 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:12:14,819 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:12:16,058 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:12:16,059 [INFO] Auditing: The Governer's Prevention Partnership
+2026-03-31 08:12:17,133 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:12:17,770 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:12:18,613 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:12:18,622 [INFO] Snapshot saved: snapshots\snapshot_2026-03-31.json
+2026-03-31 08:12:18,626 [INFO] Dashboard written: reports\dashboard_2026-03-31.html
+2026-03-31 08:12:18,626 [INFO] ==================================================
+2026-03-31 08:12:18,626 [INFO] AUDIT COMPLETE — 43 clients
+2026-03-31 08:12:18,626 [INFO]   Green:  28
+2026-03-31 08:12:18,626 [INFO]   Yellow: 13
+2026-03-31 08:12:18,627 [INFO]   Red:    2
+2026-03-31 08:12:18,627 [INFO]   Errors: 0
+2026-03-31 08:12:18,627 [INFO] Dashboard: C:\Users\WilliamTorres\OneDrive - JBIT Solutions, LLC\Desktop\KnowBe4-Audit\reports\dashboard_2026-03-31.html
+2026-03-31 08:12:18,627 [INFO] ==================================================
+2026-03-31 08:28:26,646 [INFO] === KnowBe4 Audit Starting — 2026-03-31 12:28 UTC ===
+2026-03-31 08:28:26,647 [INFO] Loaded 43 client(s) from clients.json
+2026-03-31 08:28:26,649 [INFO] Loaded previous snapshot for drift comparison
+2026-03-31 08:28:26,649 [INFO] Auditing: Adhesive Applications
+2026-03-31 08:28:27,931 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:28:28,779 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:28:29,544 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:28:29,545 [INFO] Auditing: Agnoli Sign
+2026-03-31 08:28:30,473 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:28:31,568 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:28:32,829 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:28:32,832 [INFO] Auditing: Amherst Cinema
+2026-03-31 08:28:34,497 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:28:35,420 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:28:36,742 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:28:36,744 [INFO] Auditing: Barnowl Advisory Group
+2026-03-31 08:28:38,030 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:28:38,911 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:28:39,714 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:28:39,715 [INFO] Auditing: Camfour
+2026-03-31 08:28:40,967 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:28:41,741 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:28:42,776 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:28:42,777 [INFO] Auditing: Carr Property
+2026-03-31 08:28:43,631 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:28:44,353 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:28:45,535 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:28:45,537 [INFO] Auditing: CG Family Foods
+2026-03-31 08:28:46,363 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:28:47,001 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:28:48,209 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:28:48,211 [INFO] Auditing: Chris Soleau and Associates
+2026-03-31 08:28:49,445 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:28:50,145 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:28:50,900 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:28:50,901 [INFO] Auditing: Community Child Guidance Clinic
+2026-03-31 08:28:52,026 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:28:52,766 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:28:53,560 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:28:53,561 [INFO] Auditing: Contractors Home Appliances
+2026-03-31 08:28:54,324 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:28:54,988 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:28:55,886 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:28:55,888 [INFO] Auditing: David J Decker CPA
+2026-03-31 08:28:56,660 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:28:57,483 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:28:58,451 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:28:58,453 [INFO] Auditing: Duval Precision Grinding
+2026-03-31 08:28:59,372 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:29:00,010 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:29:00,639 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:29:00,641 [INFO] Auditing: Dwight Rudd Insurance
+2026-03-31 08:29:01,411 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:29:02,090 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:29:03,280 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:29:03,282 [INFO] Auditing: Employer's Association of the Northeast
+2026-03-31 08:29:04,145 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:29:04,998 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:29:05,953 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:29:05,955 [INFO] Auditing: Expressive Design Group
+2026-03-31 08:29:06,834 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:29:07,516 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:29:08,415 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:29:08,416 [INFO] Auditing: Fallon Dental Arts
+2026-03-31 08:29:09,379 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:29:10,156 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:29:10,935 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:29:10,936 [INFO] Auditing: Fenton River Veterinary
+2026-03-31 08:29:11,804 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:29:12,953 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:29:14,124 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:29:14,127 [INFO] Auditing: Florence Family Dentistry
+2026-03-31 08:29:16,678 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:29:17,440 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:29:18,837 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:29:18,839 [INFO] Auditing: Gauthier Therrien Financial Partners
+2026-03-31 08:29:20,264 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:29:20,977 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:29:21,749 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:29:21,751 [INFO] Auditing: Gillis Insurance Agency
+2026-03-31 08:29:22,525 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:29:23,250 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:29:24,450 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:29:24,452 [INFO] Auditing: Harber Brothers
+2026-03-31 08:29:25,290 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:29:26,130 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:29:26,729 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:29:26,730 [INFO] Auditing: Heritage Land Surveying & Engineering
+2026-03-31 08:29:27,487 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:29:28,030 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:29:28,655 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:29:28,655 [INFO] Auditing: Integrity Veterinary Center
+2026-03-31 08:29:29,479 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:29:30,006 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:29:30,864 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:29:30,865 [INFO] Auditing: Jason Levine
+2026-03-31 08:29:31,662 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:29:33,570 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:29:34,366 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:29:34,367 [INFO] Auditing: KO Resources
+2026-03-31 08:29:35,221 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:29:35,892 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:29:36,627 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:29:36,629 [INFO] Auditing: Lisa Scheff Designs
+2026-03-31 08:29:37,302 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:29:38,126 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:29:38,730 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:29:38,732 [INFO] Auditing: Manufacturing Technology Group
+2026-03-31 08:29:39,417 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:29:39,894 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:29:40,634 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:29:40,636 [INFO] Auditing: McLaughlin Paper
+2026-03-31 08:29:41,307 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:29:41,969 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:29:42,725 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:29:42,726 [INFO] Auditing: Next Gen Roofing
+2026-03-31 08:29:43,802 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:29:44,341 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:29:45,095 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:29:45,097 [INFO] Auditing: October Company
+2026-03-31 08:29:45,886 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:29:46,437 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:29:47,304 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:29:47,306 [INFO] Auditing: Parker & O'Grady
+2026-03-31 08:29:48,345 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:29:48,883 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:29:49,835 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:29:49,837 [INFO] Auditing: Peter Pan Bus Lines
+2026-03-31 08:29:50,650 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:29:51,434 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:29:52,688 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:29:52,690 [INFO] Auditing: PhiloSmith
+2026-03-31 08:29:53,340 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:29:53,911 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:29:54,559 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:29:54,562 [INFO] Auditing: Retirement Consultants
+2026-03-31 08:29:55,634 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:29:56,288 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:29:57,178 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:29:57,179 [INFO] Auditing: Roots Gymnastics
+2026-03-31 08:29:58,365 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:29:59,013 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:29:59,793 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:29:59,795 [INFO] Auditing: Safety Solution Consultants
+2026-03-31 08:30:00,961 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:30:01,496 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:30:02,490 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:30:02,493 [INFO] Auditing: Salamon Flooring
+2026-03-31 08:30:03,585 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:30:04,170 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:30:04,933 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:30:04,933 [INFO] Auditing: Sherry Enterprises
+2026-03-31 08:30:06,094 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:30:06,699 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:30:07,761 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:30:07,762 [INFO] Auditing: Sullivan Poulin and Payne
+2026-03-31 08:30:08,427 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:30:09,617 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:30:10,357 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:30:10,360 [INFO] Auditing: Sypek Law and Insurance
+2026-03-31 08:30:11,037 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:30:11,998 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:30:13,035 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:30:13,037 [INFO] Auditing: The Care Center
+2026-03-31 08:30:13,907 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:30:14,432 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:30:15,323 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:30:15,324 [INFO] Auditing: The Dowd Agencies
+2026-03-31 08:30:16,046 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:30:16,837 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:30:17,781 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:30:17,784 [INFO] Auditing: The Governer's Prevention Partnership
+2026-03-31 08:30:18,798 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-03-31 08:30:19,596 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:30:20,595 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-03-31 08:30:20,606 [INFO] Snapshot saved: snapshots\snapshot_2026-03-31.json
+2026-03-31 08:30:20,609 [INFO] Dashboard written: reports\dashboard_2026-03-31.html
+2026-03-31 08:30:20,609 [INFO] ==================================================
+2026-03-31 08:30:20,609 [INFO] AUDIT COMPLETE — 43 clients
+2026-03-31 08:30:20,610 [INFO]   Green:  29
+2026-03-31 08:30:20,610 [INFO]   Yellow: 12
+2026-03-31 08:30:20,610 [INFO]   Red:    2
+2026-03-31 08:30:20,610 [INFO]   Errors: 0
+2026-03-31 08:30:20,611 [INFO] Dashboard: C:\Users\WilliamTorres\OneDrive - JBIT Solutions, LLC\Desktop\KnowBe4-Audit\reports\dashboard_2026-03-31.html
+2026-03-31 08:30:20,611 [INFO] ==================================================
+2026-04-01 08:32:06,527 [INFO] === KnowBe4 Audit Starting — 2026-04-01 12:32 UTC ===
+2026-04-01 08:32:06,529 [INFO] Loaded 43 client(s) from clients.json
+2026-04-01 08:32:06,530 [INFO] Loaded previous snapshot for drift comparison
+2026-04-01 08:32:06,531 [INFO] Auditing: Adhesive Applications
+2026-04-01 08:32:07,900 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 08:32:08,472 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:32:09,289 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:32:09,293 [INFO] [Adhesive Applications] Running phishing campaign analysis (2 campaigns)
+2026-04-01 08:32:09,293 [INFO] [Adhesive Applications] Running training campaign analysis (4 campaigns)
+2026-04-01 08:32:09,294 [INFO] Auditing: Agnoli Sign
+2026-04-01 08:32:10,308 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 08:32:10,899 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:32:11,634 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:32:11,636 [INFO] [Agnoli Sign] Running phishing campaign analysis (3 campaigns)
+2026-04-01 08:32:11,637 [INFO] [Agnoli Sign] Running training campaign analysis (8 campaigns)
+2026-04-01 08:32:11,637 [INFO] Auditing: Amherst Cinema
+2026-04-01 08:32:12,415 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 08:32:13,029 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:32:13,850 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:32:13,852 [INFO] [Amherst Cinema] Running phishing campaign analysis (3 campaigns)
+2026-04-01 08:32:13,852 [INFO] [Amherst Cinema] Running training campaign analysis (10 campaigns)
+2026-04-01 08:32:13,853 [INFO] Auditing: Barnowl Advisory Group
+2026-04-01 08:32:14,466 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 08:32:14,943 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:32:15,493 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:32:15,495 [INFO] [Barnowl Advisory Group] Running phishing campaign analysis (1 campaigns)
+2026-04-01 08:32:15,495 [INFO] [Barnowl Advisory Group] Running training campaign analysis (0 campaigns)
+2026-04-01 08:32:15,496 [INFO] Auditing: Camfour
+2026-04-01 08:32:16,152 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 08:32:17,042 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:32:18,813 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:32:18,816 [INFO] [Camfour] Running phishing campaign analysis (3 campaigns)
+2026-04-01 08:32:18,816 [INFO] [Camfour] Running training campaign analysis (8 campaigns)
+2026-04-01 08:32:18,817 [INFO] Auditing: Carr Property
+2026-04-01 08:32:19,542 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 08:32:20,638 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:32:21,302 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:32:21,302 [INFO] [Carr Property] Running phishing campaign analysis (2 campaigns)
+2026-04-01 08:32:21,303 [INFO] [Carr Property] Running training campaign analysis (7 campaigns)
+2026-04-01 08:32:21,303 [INFO] Auditing: CG Family Foods
+2026-04-01 08:32:22,215 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 08:32:22,766 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:32:23,700 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:32:23,702 [INFO] [CG Family Foods] Running phishing campaign analysis (2 campaigns)
+2026-04-01 08:32:23,702 [INFO] [CG Family Foods] Running training campaign analysis (10 campaigns)
+2026-04-01 08:32:23,703 [INFO] Auditing: Chris Soleau and Associates
+2026-04-01 08:32:24,570 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 08:32:25,254 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:32:25,715 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:32:25,716 [INFO] [Chris Soleau and Associates] Running phishing campaign analysis (1 campaigns)
+2026-04-01 08:32:25,716 [INFO] [Chris Soleau and Associates] Running training campaign analysis (0 campaigns)
+2026-04-01 08:32:25,716 [INFO] Auditing: Community Child Guidance Clinic
+2026-04-01 08:32:26,509 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 08:32:27,387 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:32:28,144 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:32:28,146 [INFO] [Community Child Guidance Clinic] Running phishing campaign analysis (2 campaigns)
+2026-04-01 08:32:28,147 [INFO] [Community Child Guidance Clinic] Running training campaign analysis (4 campaigns)
+2026-04-01 08:32:28,147 [INFO] Auditing: Contractors Home Appliances
+2026-04-01 08:32:28,841 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 08:32:29,523 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:32:31,133 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:32:31,135 [INFO] [Contractors Home Appliances] Running phishing campaign analysis (2 campaigns)
+2026-04-01 08:32:31,136 [INFO] [Contractors Home Appliances] Running training campaign analysis (4 campaigns)
+2026-04-01 08:32:31,137 [INFO] Auditing: David J Decker CPA
+2026-04-01 08:32:31,888 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 08:32:32,603 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:32:33,261 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:32:33,262 [INFO] [David J Decker CPA] Running phishing campaign analysis (2 campaigns)
+2026-04-01 08:32:33,262 [INFO] [David J Decker CPA] Running training campaign analysis (4 campaigns)
+2026-04-01 08:32:33,262 [INFO] Auditing: Duval Precision Grinding
+2026-04-01 08:32:33,854 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 08:32:34,361 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:32:35,467 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:32:35,469 [INFO] [Duval Precision Grinding] Running phishing campaign analysis (1 campaigns)
+2026-04-01 08:32:35,469 [INFO] [Duval Precision Grinding] Running training campaign analysis (0 campaigns)
+2026-04-01 08:32:35,471 [INFO] Auditing: Dwight Rudd Insurance
+2026-04-01 08:32:36,285 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 08:32:37,029 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:32:37,788 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:32:37,790 [INFO] [Dwight Rudd Insurance] Running phishing campaign analysis (4 campaigns)
+2026-04-01 08:32:37,791 [INFO] [Dwight Rudd Insurance] Running training campaign analysis (10 campaigns)
+2026-04-01 08:32:37,792 [INFO] Auditing: Employer's Association of the Northeast
+2026-04-01 08:32:38,698 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 08:32:39,311 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:32:40,267 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:32:40,271 [INFO] [Employer's Association of the Northeast] Running phishing campaign analysis (3 campaigns)
+2026-04-01 08:32:40,272 [INFO] [Employer's Association of the Northeast] Running training campaign analysis (8 campaigns)
+2026-04-01 08:32:40,273 [INFO] Auditing: Expressive Design Group
+2026-04-01 08:32:40,975 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 08:32:41,601 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:32:42,697 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:32:42,698 [INFO] [Expressive Design Group] Running phishing campaign analysis (4 campaigns)
+2026-04-01 08:32:42,698 [INFO] [Expressive Design Group] Running training campaign analysis (10 campaigns)
+2026-04-01 08:32:42,698 [INFO] Auditing: Fallon Dental Arts
+2026-04-01 08:32:43,411 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 08:32:44,137 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:32:45,461 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:32:45,464 [INFO] [Fallon Dental Arts] Running phishing campaign analysis (2 campaigns)
+2026-04-01 08:32:45,465 [INFO] [Fallon Dental Arts] Running training campaign analysis (5 campaigns)
+2026-04-01 08:32:45,465 [INFO] Auditing: Fenton River Veterinary
+2026-04-01 08:32:46,768 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 08:32:47,474 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:32:48,238 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:32:48,239 [INFO] [Fenton River Veterinary] Running phishing campaign analysis (2 campaigns)
+2026-04-01 08:32:48,239 [INFO] [Fenton River Veterinary] Running training campaign analysis (8 campaigns)
+2026-04-01 08:32:48,239 [INFO] Auditing: Florence Family Dentistry
+2026-04-01 08:32:48,918 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 08:32:49,732 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:32:50,569 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:32:50,570 [INFO] [Florence Family Dentistry] Running phishing campaign analysis (2 campaigns)
+2026-04-01 08:32:50,570 [INFO] [Florence Family Dentistry] Running training campaign analysis (8 campaigns)
+2026-04-01 08:32:50,571 [INFO] Auditing: Gauthier Therrien Financial Partners
+2026-04-01 08:32:51,266 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 08:32:52,023 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:32:52,600 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:32:52,602 [INFO] [Gauthier Therrien Financial Partners] Running phishing campaign analysis (2 campaigns)
+2026-04-01 08:32:52,603 [INFO] [Gauthier Therrien Financial Partners] Running training campaign analysis (4 campaigns)
+2026-04-01 08:32:52,604 [INFO] Auditing: Gillis Insurance Agency
+2026-04-01 08:32:53,353 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 08:32:53,878 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:32:55,391 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:32:55,393 [INFO] [Gillis Insurance Agency] Running phishing campaign analysis (2 campaigns)
+2026-04-01 08:32:55,393 [INFO] [Gillis Insurance Agency] Running training campaign analysis (6 campaigns)
+2026-04-01 08:32:55,394 [INFO] Auditing: Harber Brothers
+2026-04-01 08:32:56,282 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 08:32:56,892 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:32:57,503 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:32:57,504 [INFO] [Harber Brothers] Running phishing campaign analysis (1 campaigns)
+2026-04-01 08:32:57,505 [INFO] [Harber Brothers] Running training campaign analysis (1 campaigns)
+2026-04-01 08:32:57,505 [INFO] Auditing: Heritage Land Surveying & Engineering
+2026-04-01 08:32:58,141 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 08:32:58,660 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:32:59,393 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:32:59,394 [INFO] [Heritage Land Surveying & Engineering] Running phishing campaign analysis (1 campaigns)
+2026-04-01 08:32:59,395 [INFO] [Heritage Land Surveying & Engineering] Running training campaign analysis (0 campaigns)
+2026-04-01 08:32:59,395 [INFO] Auditing: Integrity Veterinary Center
+2026-04-01 08:33:00,409 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 08:33:00,939 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:33:01,569 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:33:01,570 [INFO] [Integrity Veterinary Center] Running phishing campaign analysis (1 campaigns)
+2026-04-01 08:33:01,570 [INFO] [Integrity Veterinary Center] Running training campaign analysis (3 campaigns)
+2026-04-01 08:33:01,570 [INFO] Auditing: Jason Levine
+2026-04-01 08:33:02,272 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 08:33:02,780 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:33:03,561 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:33:03,562 [INFO] [Jason Levine] Running phishing campaign analysis (2 campaigns)
+2026-04-01 08:33:03,563 [INFO] [Jason Levine] Running training campaign analysis (4 campaigns)
+2026-04-01 08:33:03,563 [INFO] Auditing: KO Resources
+2026-04-01 08:33:04,170 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 08:33:04,964 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:33:06,113 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:33:06,115 [INFO] [KO Resources] Running phishing campaign analysis (2 campaigns)
+2026-04-01 08:33:06,115 [INFO] [KO Resources] Running training campaign analysis (8 campaigns)
+2026-04-01 08:33:06,116 [INFO] Auditing: Lisa Scheff Designs
+2026-04-01 08:33:07,311 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 08:33:07,981 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:33:08,685 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:33:08,686 [INFO] [Lisa Scheff Designs] Running phishing campaign analysis (1 campaigns)
+2026-04-01 08:33:08,687 [INFO] [Lisa Scheff Designs] Running training campaign analysis (3 campaigns)
+2026-04-01 08:33:08,687 [INFO] Auditing: Manufacturing Technology Group
+2026-04-01 08:33:09,577 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 08:33:10,304 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:33:10,997 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:33:10,998 [INFO] [Manufacturing Technology Group] Running phishing campaign analysis (0 campaigns)
+2026-04-01 08:33:10,998 [INFO] [Manufacturing Technology Group] Running training campaign analysis (0 campaigns)
+2026-04-01 08:33:10,998 [INFO] Auditing: McLaughlin Paper
+2026-04-01 08:33:12,132 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 08:33:13,014 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:33:13,649 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:33:13,650 [INFO] [McLaughlin Paper] Running phishing campaign analysis (2 campaigns)
+2026-04-01 08:33:13,650 [INFO] [McLaughlin Paper] Running training campaign analysis (5 campaigns)
+2026-04-01 08:33:13,650 [INFO] Auditing: Next Gen Roofing
+2026-04-01 08:33:14,303 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 08:33:15,361 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:33:16,423 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:33:16,424 [INFO] [Next Gen Roofing] Running phishing campaign analysis (2 campaigns)
+2026-04-01 08:33:16,424 [INFO] [Next Gen Roofing] Running training campaign analysis (5 campaigns)
+2026-04-01 08:33:16,424 [INFO] Auditing: October Company
+2026-04-01 08:33:17,433 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 08:33:18,113 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:33:19,073 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:33:19,075 [INFO] [October Company] Running phishing campaign analysis (2 campaigns)
+2026-04-01 08:33:19,076 [INFO] [October Company] Running training campaign analysis (5 campaigns)
+2026-04-01 08:33:19,076 [INFO] Auditing: Parker & O'Grady
+2026-04-01 08:33:19,800 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 08:33:20,602 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:33:21,525 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:33:21,526 [INFO] [Parker & O'Grady] Running phishing campaign analysis (2 campaigns)
+2026-04-01 08:33:21,527 [INFO] [Parker & O'Grady] Running training campaign analysis (8 campaigns)
+2026-04-01 08:33:21,527 [INFO] Auditing: Peter Pan Bus Lines
+2026-04-01 08:33:22,200 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 08:33:22,951 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:33:23,866 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:33:23,867 [INFO] [Peter Pan Bus Lines] Running phishing campaign analysis (2 campaigns)
+2026-04-01 08:33:23,868 [INFO] [Peter Pan Bus Lines] Running training campaign analysis (7 campaigns)
+2026-04-01 08:33:23,869 [INFO] Auditing: PhiloSmith
+2026-04-01 08:33:24,691 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 08:33:25,450 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:33:26,268 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:33:26,270 [INFO] [PhiloSmith] Running phishing campaign analysis (1 campaigns)
+2026-04-01 08:33:26,271 [INFO] [PhiloSmith] Running training campaign analysis (8 campaigns)
+2026-04-01 08:33:26,271 [INFO] Auditing: Retirement Consultants
+2026-04-01 08:33:26,894 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 08:33:27,470 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:33:28,272 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:33:28,274 [INFO] [Retirement Consultants] Running phishing campaign analysis (2 campaigns)
+2026-04-01 08:33:28,274 [INFO] [Retirement Consultants] Running training campaign analysis (8 campaigns)
+2026-04-01 08:33:28,275 [INFO] Auditing: Roots Gymnastics
+2026-04-01 08:33:28,959 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 08:33:29,504 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:33:30,445 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:33:30,446 [INFO] [Roots Gymnastics] Running phishing campaign analysis (2 campaigns)
+2026-04-01 08:33:30,446 [INFO] [Roots Gymnastics] Running training campaign analysis (7 campaigns)
+2026-04-01 08:33:30,446 [INFO] Auditing: Safety Solution Consultants
+2026-04-01 08:33:31,369 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 08:33:31,896 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:33:32,644 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:33:32,646 [INFO] [Safety Solution Consultants] Running phishing campaign analysis (2 campaigns)
+2026-04-01 08:33:32,646 [INFO] [Safety Solution Consultants] Running training campaign analysis (4 campaigns)
+2026-04-01 08:33:32,647 [INFO] Auditing: Salamon Flooring
+2026-04-01 08:33:33,446 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 08:33:34,088 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:33:34,811 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:33:34,813 [INFO] [Salamon Flooring] Running phishing campaign analysis (4 campaigns)
+2026-04-01 08:33:34,813 [INFO] [Salamon Flooring] Running training campaign analysis (10 campaigns)
+2026-04-01 08:33:34,814 [INFO] Auditing: Sherry Enterprises
+2026-04-01 08:33:35,461 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 08:33:35,999 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:33:37,806 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:33:37,808 [INFO] [Sherry Enterprises] Running phishing campaign analysis (2 campaigns)
+2026-04-01 08:33:37,809 [INFO] [Sherry Enterprises] Running training campaign analysis (5 campaigns)
+2026-04-01 08:33:37,809 [INFO] Auditing: Sullivan Poulin and Payne
+2026-04-01 08:33:39,259 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 08:33:39,838 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:33:40,508 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:33:40,510 [INFO] [Sullivan Poulin and Payne] Running phishing campaign analysis (2 campaigns)
+2026-04-01 08:33:40,510 [INFO] [Sullivan Poulin and Payne] Running training campaign analysis (8 campaigns)
+2026-04-01 08:33:40,511 [INFO] Auditing: Sypek Law and Insurance
+2026-04-01 08:33:41,413 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 08:33:42,014 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:33:42,694 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:33:42,695 [INFO] [Sypek Law and Insurance] Running phishing campaign analysis (2 campaigns)
+2026-04-01 08:33:42,695 [INFO] [Sypek Law and Insurance] Running training campaign analysis (5 campaigns)
+2026-04-01 08:33:42,695 [INFO] Auditing: The Care Center
+2026-04-01 08:33:43,467 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 08:33:44,153 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:33:44,878 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:33:44,880 [INFO] [The Care Center] Running phishing campaign analysis (3 campaigns)
+2026-04-01 08:33:44,881 [INFO] [The Care Center] Running training campaign analysis (7 campaigns)
+2026-04-01 08:33:44,881 [INFO] Auditing: The Dowd Agencies
+2026-04-01 08:33:45,517 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 08:33:46,549 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:33:47,418 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:33:47,421 [INFO] [The Dowd Agencies] Running phishing campaign analysis (5 campaigns)
+2026-04-01 08:33:47,421 [INFO] [The Dowd Agencies] Running training campaign analysis (10 campaigns)
+2026-04-01 08:33:47,422 [INFO] Auditing: The Governer's Prevention Partnership
+2026-04-01 08:33:48,191 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 08:33:48,853 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:33:49,639 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 08:33:49,641 [INFO] [The Governer's Prevention Partnership] Running phishing campaign analysis (2 campaigns)
+2026-04-01 08:33:49,642 [INFO] [The Governer's Prevention Partnership] Running training campaign analysis (8 campaigns)
+2026-04-01 08:33:49,655 [INFO] Snapshot saved: snapshots\snapshot_2026-04-01.json
+2026-04-01 08:33:49,658 [INFO] Dashboard written: reports\dashboard_2026-04-01.html
+2026-04-01 08:33:49,658 [INFO] ==================================================
+2026-04-01 08:33:49,658 [INFO] AUDIT COMPLETE — 43 clients
+2026-04-01 08:33:49,659 [INFO]   Green:  33
+2026-04-01 08:33:49,659 [INFO]   Yellow: 8
+2026-04-01 08:33:49,659 [INFO]   Red:    2
+2026-04-01 08:33:49,660 [INFO]   Errors: 0
+2026-04-01 08:33:49,660 [INFO] Dashboard: C:\Users\WilliamTorres\OneDrive - JBIT Solutions, LLC\Desktop\KnowBe4-Audit\reports\dashboard_2026-04-01.html
+2026-04-01 08:33:49,660 [INFO] ==================================================
+2026-04-01 09:30:36,730 [INFO] === Single-Client Audit: Adhesive ===
+2026-04-01 09:30:36,731 [INFO] Loaded 43 client(s) from clients.json
+2026-04-01 09:30:36,733 [INFO] Single-client audit: Adhesive Applications
+2026-04-01 09:30:36,733 [INFO] Auditing: Adhesive Applications
+2026-04-01 09:30:38,589 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 09:30:39,561 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:30:41,326 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:30:41,328 [INFO] [Adhesive Applications] Running phishing campaign analysis (2 campaigns)
+2026-04-01 09:30:41,329 [INFO] [Adhesive Applications] Running training campaign analysis (5 campaigns)
+2026-04-01 09:35:06,332 [INFO] === KnowBe4 Audit Starting — 2026-04-01 13:35 UTC ===
+2026-04-01 09:35:06,333 [INFO] Loaded 43 client(s) from clients.json
+2026-04-01 09:35:06,334 [INFO] Loaded previous snapshot for drift comparison
+2026-04-01 09:35:06,335 [INFO] Auditing: Adhesive Applications
+2026-04-01 09:35:07,143 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 09:35:08,048 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:35:10,606 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:35:10,609 [INFO] [Adhesive Applications] Running phishing campaign analysis (2 campaigns)
+2026-04-01 09:35:10,610 [INFO] [Adhesive Applications] Running training campaign analysis (5 campaigns)
+2026-04-01 09:35:10,610 [INFO] Auditing: Agnoli Sign
+2026-04-01 09:35:11,620 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 09:35:12,582 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:35:15,505 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:35:15,507 [INFO] [Agnoli Sign] Running phishing campaign analysis (3 campaigns)
+2026-04-01 09:35:15,507 [INFO] [Agnoli Sign] Running training campaign analysis (9 campaigns)
+2026-04-01 09:35:15,508 [INFO] Auditing: Amherst Cinema
+2026-04-01 09:35:17,369 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 09:35:18,134 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:35:19,068 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:35:19,069 [INFO] [Amherst Cinema] Running phishing campaign analysis (3 campaigns)
+2026-04-01 09:35:19,069 [INFO] [Amherst Cinema] Running training campaign analysis (10 campaigns)
+2026-04-01 09:35:19,069 [INFO] Auditing: Barnowl Advisory Group
+2026-04-01 09:35:19,990 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 09:35:20,933 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:35:22,488 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:35:22,488 [INFO] [Barnowl Advisory Group] Running phishing campaign analysis (1 campaigns)
+2026-04-01 09:35:22,489 [INFO] [Barnowl Advisory Group] Running training campaign analysis (1 campaigns)
+2026-04-01 09:35:22,489 [INFO] Auditing: Camfour
+2026-04-01 09:35:24,172 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 09:35:24,893 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:35:25,911 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:35:25,912 [INFO] [Camfour] Running phishing campaign analysis (3 campaigns)
+2026-04-01 09:35:25,912 [INFO] [Camfour] Running training campaign analysis (9 campaigns)
+2026-04-01 09:35:25,913 [INFO] Auditing: Carr Property
+2026-04-01 09:35:26,590 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 09:35:27,276 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:35:28,072 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:35:28,074 [INFO] [Carr Property] Running phishing campaign analysis (2 campaigns)
+2026-04-01 09:35:28,074 [INFO] [Carr Property] Running training campaign analysis (8 campaigns)
+2026-04-01 09:35:28,075 [INFO] Auditing: CG Family Foods
+2026-04-01 09:35:29,005 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 09:35:29,564 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:35:30,296 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:35:30,298 [INFO] [CG Family Foods] Running phishing campaign analysis (2 campaigns)
+2026-04-01 09:35:30,299 [INFO] [CG Family Foods] Running training campaign analysis (10 campaigns)
+2026-04-01 09:35:30,299 [INFO] Auditing: Chris Soleau and Associates
+2026-04-01 09:35:31,011 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 09:35:32,066 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:35:33,555 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:35:33,556 [INFO] [Chris Soleau and Associates] Running phishing campaign analysis (1 campaigns)
+2026-04-01 09:35:33,557 [INFO] [Chris Soleau and Associates] Running training campaign analysis (1 campaigns)
+2026-04-01 09:35:33,558 [INFO] Auditing: Community Child Guidance Clinic
+2026-04-01 09:35:34,597 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 09:35:35,462 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:35:36,304 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:35:36,305 [INFO] [Community Child Guidance Clinic] Running phishing campaign analysis (2 campaigns)
+2026-04-01 09:35:36,305 [INFO] [Community Child Guidance Clinic] Running training campaign analysis (5 campaigns)
+2026-04-01 09:35:36,306 [INFO] Auditing: Contractors Home Appliances
+2026-04-01 09:35:36,944 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 09:35:37,549 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:35:38,444 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:35:38,445 [INFO] [Contractors Home Appliances] Running phishing campaign analysis (2 campaigns)
+2026-04-01 09:35:38,445 [INFO] [Contractors Home Appliances] Running training campaign analysis (5 campaigns)
+2026-04-01 09:35:38,446 [INFO] Auditing: David J Decker CPA
+2026-04-01 09:35:39,056 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 09:35:39,757 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:35:40,567 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:35:40,568 [INFO] [David J Decker CPA] Running phishing campaign analysis (2 campaigns)
+2026-04-01 09:35:40,569 [INFO] [David J Decker CPA] Running training campaign analysis (5 campaigns)
+2026-04-01 09:35:40,569 [INFO] Auditing: Duval Precision Grinding
+2026-04-01 09:35:43,555 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 09:35:44,192 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:35:45,010 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:35:45,011 [INFO] [Duval Precision Grinding] Running phishing campaign analysis (1 campaigns)
+2026-04-01 09:35:45,011 [INFO] [Duval Precision Grinding] Running training campaign analysis (1 campaigns)
+2026-04-01 09:35:45,011 [INFO] Auditing: Dwight Rudd Insurance
+2026-04-01 09:35:45,851 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 09:35:46,687 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:35:47,733 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:35:47,734 [INFO] [Dwight Rudd Insurance] Running phishing campaign analysis (4 campaigns)
+2026-04-01 09:35:47,734 [INFO] [Dwight Rudd Insurance] Running training campaign analysis (10 campaigns)
+2026-04-01 09:35:47,735 [INFO] Auditing: Employer's Association of the Northeast
+2026-04-01 09:35:48,954 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 09:35:50,117 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:35:51,124 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:35:51,125 [INFO] [Employer's Association of the Northeast] Running phishing campaign analysis (3 campaigns)
+2026-04-01 09:35:51,125 [INFO] [Employer's Association of the Northeast] Running training campaign analysis (9 campaigns)
+2026-04-01 09:35:51,126 [INFO] Auditing: Expressive Design Group
+2026-04-01 09:35:52,077 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 09:35:52,683 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:35:53,431 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:35:53,432 [INFO] [Expressive Design Group] Running phishing campaign analysis (4 campaigns)
+2026-04-01 09:35:53,432 [INFO] [Expressive Design Group] Running training campaign analysis (10 campaigns)
+2026-04-01 09:35:53,432 [INFO] Auditing: Fallon Dental Arts
+2026-04-01 09:35:54,810 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 09:35:56,051 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:35:56,828 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:35:56,829 [INFO] [Fallon Dental Arts] Running phishing campaign analysis (2 campaigns)
+2026-04-01 09:35:56,830 [INFO] [Fallon Dental Arts] Running training campaign analysis (6 campaigns)
+2026-04-01 09:35:56,830 [INFO] Auditing: Fenton River Veterinary
+2026-04-01 09:35:57,615 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 09:35:58,238 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:35:58,932 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:35:58,934 [INFO] [Fenton River Veterinary] Running phishing campaign analysis (2 campaigns)
+2026-04-01 09:35:58,934 [INFO] [Fenton River Veterinary] Running training campaign analysis (9 campaigns)
+2026-04-01 09:35:58,935 [INFO] Auditing: Florence Family Dentistry
+2026-04-01 09:35:59,584 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 09:36:00,130 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:36:00,972 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:36:00,972 [INFO] [Florence Family Dentistry] Running phishing campaign analysis (2 campaigns)
+2026-04-01 09:36:00,973 [INFO] [Florence Family Dentistry] Running training campaign analysis (9 campaigns)
+2026-04-01 09:36:00,973 [INFO] Auditing: Gauthier Therrien Financial Partners
+2026-04-01 09:36:01,639 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 09:36:02,375 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:36:03,179 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:36:03,180 [INFO] [Gauthier Therrien Financial Partners] Running phishing campaign analysis (2 campaigns)
+2026-04-01 09:36:03,180 [INFO] [Gauthier Therrien Financial Partners] Running training campaign analysis (5 campaigns)
+2026-04-01 09:36:03,181 [INFO] Auditing: Gillis Insurance Agency
+2026-04-01 09:36:04,323 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 09:36:05,386 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:36:06,958 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:36:06,960 [INFO] [Gillis Insurance Agency] Running phishing campaign analysis (2 campaigns)
+2026-04-01 09:36:06,961 [INFO] [Gillis Insurance Agency] Running training campaign analysis (7 campaigns)
+2026-04-01 09:36:06,962 [INFO] Auditing: Harber Brothers
+2026-04-01 09:36:07,680 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 09:36:08,243 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:36:09,305 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:36:09,306 [INFO] [Harber Brothers] Running phishing campaign analysis (1 campaigns)
+2026-04-01 09:36:09,307 [INFO] [Harber Brothers] Running training campaign analysis (2 campaigns)
+2026-04-01 09:36:09,308 [INFO] Auditing: Heritage Land Surveying & Engineering
+2026-04-01 09:36:10,396 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 09:36:10,989 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:36:11,757 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:36:11,758 [INFO] [Heritage Land Surveying & Engineering] Running phishing campaign analysis (1 campaigns)
+2026-04-01 09:36:11,758 [INFO] [Heritage Land Surveying & Engineering] Running training campaign analysis (1 campaigns)
+2026-04-01 09:36:11,759 [INFO] Auditing: Integrity Veterinary Center
+2026-04-01 09:36:12,656 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 09:36:13,250 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:36:13,914 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:36:13,915 [INFO] [Integrity Veterinary Center] Running phishing campaign analysis (1 campaigns)
+2026-04-01 09:36:13,915 [INFO] [Integrity Veterinary Center] Running training campaign analysis (4 campaigns)
+2026-04-01 09:36:13,916 [INFO] Auditing: Jason Levine
+2026-04-01 09:36:15,202 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 09:36:15,791 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:36:17,321 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:36:17,323 [INFO] [Jason Levine] Running phishing campaign analysis (2 campaigns)
+2026-04-01 09:36:17,323 [INFO] [Jason Levine] Running training campaign analysis (5 campaigns)
+2026-04-01 09:36:17,324 [INFO] Auditing: KO Resources
+2026-04-01 09:36:18,298 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 09:36:19,023 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:36:19,798 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:36:19,799 [INFO] [KO Resources] Running phishing campaign analysis (2 campaigns)
+2026-04-01 09:36:19,799 [INFO] [KO Resources] Running training campaign analysis (9 campaigns)
+2026-04-01 09:36:19,799 [INFO] Auditing: Lisa Scheff Designs
+2026-04-01 09:36:20,671 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 09:36:21,765 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:36:22,420 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:36:22,422 [INFO] [Lisa Scheff Designs] Running phishing campaign analysis (1 campaigns)
+2026-04-01 09:36:22,423 [INFO] [Lisa Scheff Designs] Running training campaign analysis (4 campaigns)
+2026-04-01 09:36:22,423 [INFO] Auditing: Manufacturing Technology Group
+2026-04-01 09:36:23,367 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 09:36:23,832 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:36:24,867 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:36:24,868 [INFO] [Manufacturing Technology Group] Running phishing campaign analysis (0 campaigns)
+2026-04-01 09:36:24,868 [INFO] [Manufacturing Technology Group] Running training campaign analysis (1 campaigns)
+2026-04-01 09:36:24,869 [INFO] Auditing: McLaughlin Paper
+2026-04-01 09:36:25,848 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 09:36:26,501 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:36:27,281 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:36:27,282 [INFO] [McLaughlin Paper] Running phishing campaign analysis (2 campaigns)
+2026-04-01 09:36:27,283 [INFO] [McLaughlin Paper] Running training campaign analysis (6 campaigns)
+2026-04-01 09:36:27,284 [INFO] Auditing: Next Gen Roofing
+2026-04-01 09:36:27,919 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 09:36:28,560 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:36:29,397 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:36:29,398 [INFO] [Next Gen Roofing] Running phishing campaign analysis (2 campaigns)
+2026-04-01 09:36:29,398 [INFO] [Next Gen Roofing] Running training campaign analysis (6 campaigns)
+2026-04-01 09:36:29,398 [INFO] Auditing: October Company
+2026-04-01 09:36:30,094 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 09:36:30,886 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:36:31,739 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:36:31,741 [INFO] [October Company] Running phishing campaign analysis (2 campaigns)
+2026-04-01 09:36:31,741 [INFO] [October Company] Running training campaign analysis (6 campaigns)
+2026-04-01 09:36:31,741 [INFO] Auditing: Parker & O'Grady
+2026-04-01 09:36:32,574 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 09:36:33,261 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:36:34,652 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:36:34,654 [INFO] [Parker & O'Grady] Running phishing campaign analysis (2 campaigns)
+2026-04-01 09:36:34,655 [INFO] [Parker & O'Grady] Running training campaign analysis (9 campaigns)
+2026-04-01 09:36:34,656 [INFO] Auditing: Peter Pan Bus Lines
+2026-04-01 09:36:35,521 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 09:36:36,217 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:36:37,007 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:36:37,008 [INFO] [Peter Pan Bus Lines] Running phishing campaign analysis (2 campaigns)
+2026-04-01 09:36:37,009 [INFO] [Peter Pan Bus Lines] Running training campaign analysis (8 campaigns)
+2026-04-01 09:36:37,010 [INFO] Auditing: PhiloSmith
+2026-04-01 09:36:37,666 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 09:36:38,205 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:36:38,955 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:36:38,957 [INFO] [PhiloSmith] Running phishing campaign analysis (1 campaigns)
+2026-04-01 09:36:38,958 [INFO] [PhiloSmith] Running training campaign analysis (9 campaigns)
+2026-04-01 09:36:38,959 [INFO] Auditing: Retirement Consultants
+2026-04-01 09:36:39,916 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 09:36:40,665 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:36:41,352 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:36:41,354 [INFO] [Retirement Consultants] Running phishing campaign analysis (2 campaigns)
+2026-04-01 09:36:41,354 [INFO] [Retirement Consultants] Running training campaign analysis (9 campaigns)
+2026-04-01 09:36:41,355 [INFO] Auditing: Roots Gymnastics
+2026-04-01 09:36:42,093 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 09:36:43,031 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:36:43,767 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:36:43,769 [INFO] [Roots Gymnastics] Running phishing campaign analysis (2 campaigns)
+2026-04-01 09:36:43,770 [INFO] [Roots Gymnastics] Running training campaign analysis (8 campaigns)
+2026-04-01 09:36:43,771 [INFO] Auditing: Safety Solution Consultants
+2026-04-01 09:36:45,078 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 09:36:45,610 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:36:47,332 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:36:47,333 [INFO] [Safety Solution Consultants] Running phishing campaign analysis (2 campaigns)
+2026-04-01 09:36:47,333 [INFO] [Safety Solution Consultants] Running training campaign analysis (5 campaigns)
+2026-04-01 09:36:47,334 [INFO] Auditing: Salamon Flooring
+2026-04-01 09:36:48,517 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 09:36:49,204 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:36:49,971 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:36:49,974 [INFO] [Salamon Flooring] Running phishing campaign analysis (4 campaigns)
+2026-04-01 09:36:49,974 [INFO] [Salamon Flooring] Running training campaign analysis (10 campaigns)
+2026-04-01 09:36:49,975 [INFO] Auditing: Sherry Enterprises
+2026-04-01 09:36:51,159 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 09:36:51,759 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:36:52,429 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:36:52,430 [INFO] [Sherry Enterprises] Running phishing campaign analysis (2 campaigns)
+2026-04-01 09:36:52,431 [INFO] [Sherry Enterprises] Running training campaign analysis (6 campaigns)
+2026-04-01 09:36:52,431 [INFO] Auditing: Sullivan Poulin and Payne
+2026-04-01 09:36:53,110 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 09:36:53,697 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:36:54,508 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:36:54,509 [INFO] [Sullivan Poulin and Payne] Running phishing campaign analysis (2 campaigns)
+2026-04-01 09:36:54,509 [INFO] [Sullivan Poulin and Payne] Running training campaign analysis (9 campaigns)
+2026-04-01 09:36:54,509 [INFO] Auditing: Sypek Law and Insurance
+2026-04-01 09:36:55,214 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 09:36:55,765 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:36:56,701 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:36:56,701 [INFO] [Sypek Law and Insurance] Running phishing campaign analysis (2 campaigns)
+2026-04-01 09:36:56,701 [INFO] [Sypek Law and Insurance] Running training campaign analysis (6 campaigns)
+2026-04-01 09:36:56,702 [INFO] Auditing: The Care Center
+2026-04-01 09:36:57,639 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 09:36:58,322 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:36:59,035 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:36:59,037 [INFO] [The Care Center] Running phishing campaign analysis (3 campaigns)
+2026-04-01 09:36:59,037 [INFO] [The Care Center] Running training campaign analysis (8 campaigns)
+2026-04-01 09:36:59,037 [INFO] Auditing: The Dowd Agencies
+2026-04-01 09:36:59,783 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 09:37:00,519 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:37:01,710 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:37:01,711 [INFO] [The Dowd Agencies] Running phishing campaign analysis (5 campaigns)
+2026-04-01 09:37:01,711 [INFO] [The Dowd Agencies] Running training campaign analysis (10 campaigns)
+2026-04-01 09:37:01,712 [INFO] Auditing: The Governer's Prevention Partnership
+2026-04-01 09:37:02,705 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 09:37:03,468 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:37:04,693 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:37:04,695 [INFO] [The Governer's Prevention Partnership] Running phishing campaign analysis (2 campaigns)
+2026-04-01 09:37:04,695 [INFO] [The Governer's Prevention Partnership] Running training campaign analysis (9 campaigns)
+2026-04-01 09:37:04,720 [INFO] Snapshot saved: snapshots\snapshot_2026-04-01.json
+2026-04-01 09:37:04,725 [INFO] Dashboard written: reports\dashboard_2026-04-01.html
+2026-04-01 09:37:04,726 [INFO] ==================================================
+2026-04-01 09:37:04,726 [INFO] AUDIT COMPLETE — 43 clients
+2026-04-01 09:37:04,726 [INFO]   Green:  33
+2026-04-01 09:37:04,726 [INFO]   Yellow: 8
+2026-04-01 09:37:04,727 [INFO]   Red:    2
+2026-04-01 09:37:04,727 [INFO]   Errors: 0
+2026-04-01 09:37:04,728 [INFO] Dashboard: C:\Users\WilliamTorres\OneDrive - JBIT Solutions, LLC\Desktop\KnowBe4-Audit\reports\dashboard_2026-04-01.html
+2026-04-01 09:37:04,728 [INFO] ==================================================
+2026-04-01 09:42:40,258 [INFO] Dashboard written: reports\dashboard_2026-04-01.html
+2026-04-01 09:45:43,161 [INFO] === Single-Client Audit: The Care Center ===
+2026-04-01 09:45:43,162 [INFO] Loaded 43 client(s) from clients.json
+2026-04-01 09:45:43,163 [INFO] Single-client audit: The Care Center
+2026-04-01 09:45:43,164 [INFO] Auditing: The Care Center
+2026-04-01 09:45:44,158 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 09:45:44,709 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:45:45,494 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 09:45:45,496 [INFO] [The Care Center] Running phishing campaign analysis (3 campaigns)
+2026-04-01 09:45:45,497 [INFO] [The Care Center] Running training campaign analysis (8 campaigns)
+2026-04-01 12:11:33,165 [INFO] Processing request of type ListToolsRequest
+2026-04-01 12:12:43,394 [INFO] Processing request of type CallToolRequest
+2026-04-01 12:12:43,397 [INFO] Loaded 43 client(s) from clients.json
+2026-04-01 12:12:43,400 [INFO] Single-client audit: Adhesive Applications
+2026-04-01 12:12:43,401 [INFO] Auditing: Adhesive Applications
+2026-04-01 12:12:44,217 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/groups?per_page=500&page=1&status=active "HTTP/1.1 200 OK"
+2026-04-01 12:12:44,875 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/phishing/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 12:12:45,765 [INFO] HTTP Request: GET https://us.api.knowbe4.com/v1/training/campaigns?per_page=500 "HTTP/1.1 200 OK"
+2026-04-01 12:12:45,767 [INFO] [Adhesive Applications] Running phishing campaign analysis (2 campaigns)
+2026-04-01 12:12:45,767 [INFO] [Adhesive Applications] Running training campaign analysis (5 campaigns)
