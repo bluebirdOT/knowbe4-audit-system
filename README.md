@@ -2,7 +2,7 @@
 
 An agentic Python system that automates KnowBe4 security compliance auditing across all managed client accounts via a Model Context Protocol (MCP) server. A single natural-language prompt to Claude triggers a full cross-account audit — no manual dashboard logins required.
 
-Built and deployed in production at a managed service provider managing 10+ client accounts.
+Built and ready for deployment in production at a managed service provider managing 43 enrolled client accounts.
 
 ---
 
@@ -60,7 +60,7 @@ The MCP server exposes **10 tools** and **2 prompts** to Claude Desktop. Logging
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/knowbe4-audit-system.git
+git clone https://github.com/bluebirdOT/knowbe4-audit-system.git
 cd knowbe4-audit-system
 ```
 
